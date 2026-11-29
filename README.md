@@ -4,13 +4,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DanacoOfficial/.github/main/profile/banner-dark.png">
-  <img src="https://raw.githubusercontent.com/DanacoOfficial/.github/main/profile/banner.png" alt="Danaco Group" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+  <img src="assets/banner.png" alt="Dariusz Naharnowicz, founder and President of Danaco Group" width="100%">
 </picture>
-
-# Dariusz Naharnowicz
-
-**Founder and President of Danaco Group**, a Polish-Estonian capital group active in premium hospitality, legal-tech, real estate, media and investments.
 
 [www.danaco-group.pl](https://danaco-group.pl) · Cieszyn, Poland · Tallinn, Estonia
 
