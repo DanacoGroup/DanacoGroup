@@ -5,7 +5,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-  <img src="assets/banner.png" alt="Dariusz Naharnowicz, founder and President of Danaco Group" width="100%">
+  <img src="assets/banner.png" alt="Dariusz Naharnowicz, founder and lead engineer of Danaco Group: programming languages, AI agent runtimes, legal-tech and platforms" width="100%">
 </picture>
 
 **Founder and President of Danaco Group · Lead engineer of [Danaco Official](https://github.com/DanacoOfficial)**
