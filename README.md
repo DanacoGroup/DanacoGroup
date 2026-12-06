@@ -44,8 +44,8 @@ AI agents perform the work; decisions, approvals and accountability remain with 
 | Repository layout | One repository per product, monorepository layout by profile (`apps/`, `services/`, `packages/`, `contracts/`, `deploy/`, `tests/`, `docs/`) |
 | Change flow | Trunk-based development, short-lived branches, pull requests merged only through a merge queue |
 | Commits and versions | Conventional Commits 1.0.0 with DCO sign-off, Semantic Versioning 2.0.0, changelog per release |
-| Verification | Local verification engine before every push, contract tests, integration and end-to-end suites, secret scanning in history |
-| Security | Dependabot in every repository; secret scanning with push protection and CodeQL in public repositories; private vulnerability reporting |
+| Verification | Own verification infrastructure instead of hosted CI: verification engine before every push and merge, contract tests, integration and end-to-end suites, secret scanning in history |
+| Security | Dependabot in every repository; secret scanning with push protection in public repositories; private vulnerability reporting |
 
 ## Engineering at a glance
 
