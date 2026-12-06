@@ -1,0 +1,30 @@
+{
+  "groups": [
+    {
+      "title": "Developer platform and AI agent runtime",
+      "summary": "Agent runtime, terminal application, MCP tool server, model gateway, a journaled command shell and the program catalog used by agents in production.",
+      "repositories": ["danaco-code-cli", "danaco-code-mcp", "danaco-api-gateway", "danaco-nurt", "danaco-console", "danaco-programs"]
+    },
+    {
+      "title": "Application platforms",
+      "summary": "Multi-application platforms with shared identity, mail, browser, voice and assistant services, delivered as polyglot monorepositories.",
+      "repositories": ["danaco-nexus-1.0", "danaco-nexus-2.0", "danaco-nexus-pulse", "danaco-mail", "danaco-lynx", "danaco-aio", "danaco-too"]
+    },
+    {
+      "title": "Legal technology",
+      "summary": "Versioned Polish law corpus with retrieval-augmented search, legal reasoning engine with source attribution and the e-Kancelaria law-firm application.",
+      "repositories": ["danaco-lex", "danaco-lex-instytucje", "danaco-core", "danaco-e-kancelaria"]
+    },
+    {
+      "title": "Infrastructure, quality and operations",
+      "summary": "Server configuration as code, release tooling, diagnostics, standards enforcement and the repository template every project is created from.",
+      "repositories": ["danaco-config", "danaco-diagnostic", "danaco-standards-monitor", "danaco-pilot", "danaco-repository-template"]
+    },
+    {
+      "title": "Corporate",
+      "summary": "Websites and organization-wide community health files.",
+      "repositories": ["danaco-group", ".github"]
+    }
+  ],
+  "hidden": []
+}
