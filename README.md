@@ -106,7 +106,7 @@ Server configuration as code, release tooling, diagnostics, standards enforcemen
 | [danaco-diagnostic](https://github.com/DanacoOfficial/danaco-diagnostic) | Danaco Diagnostic: Danaco server diagnostics — resources, services, backups, scheduled tasks and alerts on the diagnostics page. | Python, JavaScript, CSS | 1,648 |
 | [danaco-standards-monitor](https://github.com/DanacoOfficial/danaco-standards-monitor) | Danaco Standards Monitor: one program checking standards, quality and compliance of Danaco agents and servers. | Go | 75 |
 | [danaco-pilot](https://github.com/DanacoOfficial/danaco-pilot) | Danaco Pilot: core of the e-Administrator (eadmin-core) with its skills — mirror of the danaco-server production setup. | JavaScript, Python, HTML | 144 |
-| [danaco-repository-template](https://github.com/DanacoOfficial/danaco-repository-template) | Wzorzec repozytorium Danaco: dokumenty, workflow, haki i zasady pracy; projekty zakłada narzędzie GitRepositoryCreate. | Python, Shell | 9 |
+| [danaco-repository-template](https://github.com/DanacoOfficial/danaco-repository-template) | Danaco repository template: documents, workflows, hooks and working rules; projects are created with the GitRepositoryCreate tool. | Python, Shell | 9 |
 
 #### Corporate
 
