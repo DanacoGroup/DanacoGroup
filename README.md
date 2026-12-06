@@ -66,7 +66,7 @@ Agent runtime, terminal application, MCP tool server, model gateway, a journaled
 | Repository | Scope | Stack | Commits |
 |---|---|---|--:|
 | [danaco-code-cli](https://github.com/DanacoOfficial/danaco-code-cli) | Danaco Code: terminal application of the Danaco agent — sectors, architecture, build and product tests. | TypeScript, Python, Shell | 589 |
-| [danaco-code-mcp](https://github.com/DanacoOfficial/danaco-code-mcp) | danaco-code-mcp: Danaco MCP tool package for Danaco Code CLI — shared core and a single Danaco MCP server. | Python, Shell, TypeScript | 497 |
+| [danaco-code-mcp](https://github.com/DanacoOfficial/danaco-code-mcp) | danaco-code-mcp: Danaco MCP tool package for Danaco Code CLI — shared core and a single Danaco MCP server. | Python, Shell, TypeScript | 499 |
 | [danaco-api-gateway](https://github.com/DanacoOfficial/danaco-api-gateway) | Danaco API Gateway: service gateway of Danaco Code — Danaco account sign-in, model provider keys and routing to backend services. | TypeScript, Python, Shell | 30 |
 | [danaco-nurt](https://github.com/DanacoOfficial/danaco-nurt) | Danaco Nurt: a command shell and language where every change can be undone. | Rust, JavaScript, Python | 2,830 |
 | [danaco-console](https://github.com/DanacoOfficial/danaco-console) | Danaco Console: hybrid application for working with AI models — Go core, TypeScript interface, Tauri 2 shell. | Go, HTML, TypeScript | 4,374 |
@@ -103,6 +103,7 @@ Server configuration as code, release tooling, diagnostics, standards enforcemen
 
 | Repository | Scope | Stack | Commits |
 |---|---|---|--:|
+| danaco-config <sub>private</sub> | Danaco Config: single source of the Danaco server configuration — server management, Code CLI profiles, accounts and system prompts. | Python, Shell, C++ | 2,673 |
 | [danaco-diagnostic](https://github.com/DanacoOfficial/danaco-diagnostic) | Danaco Diagnostic: Danaco server diagnostics — resources, services, backups, scheduled tasks and alerts on the diagnostics page. | Python, JavaScript, CSS | 1,648 |
 | [danaco-standards-monitor](https://github.com/DanacoOfficial/danaco-standards-monitor) | Danaco Standards Monitor: one program checking standards, quality and compliance of Danaco agents and servers. | Go | 75 |
 | [danaco-pilot](https://github.com/DanacoOfficial/danaco-pilot) | Danaco Pilot: core of the e-Administrator (eadmin-core) with its skills — mirror of the danaco-server production setup. | JavaScript, Python, HTML | 144 |
@@ -115,7 +116,7 @@ Websites and organization-wide community health files.
 | Repository | Scope | Stack | Commits |
 |---|---|---|--:|
 | [danaco-group](https://github.com/DanacoOfficial/danaco-group) | Danaco Group: the Danaco Group website (monorepo). | HTML, CSS, JavaScript | 24 |
-| [.github](https://github.com/DanacoOfficial/.github) | Danaco Official organization profile and default community health files: SECURITY, CONTRIBUTING, CODE_OF_CONDUCT, SUPPORT, issue and pull request templates. | — | 12 |
+| [.github](https://github.com/DanacoOfficial/.github) | Danaco Official organization profile and default community health files: SECURITY, CONTRIBUTING, CODE_OF_CONDUCT, SUPPORT, issue and pull request templates. | — | 16 |
 
 <sub>Generated 2026-12-06 from the GitHub API by `.github/scripts/profile_stats.py`; private repositories are listed by name and scope only.</sub>
 
