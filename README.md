@@ -65,12 +65,12 @@ Agent runtime, terminal application, MCP tool server, model gateway, a journaled
 
 | Repository | Scope | Stack | Commits |
 |---|---|---|--:|
-| [danaco-code-cli](https://github.com/DanacoOfficial/danaco-code-cli) | Danaco Code: terminal application of the Danaco agent — sectors, architecture, build and product tests. | TypeScript, Python, Shell | 589 |
-| [danaco-code-mcp](https://github.com/DanacoOfficial/danaco-code-mcp) | danaco-code-mcp: Danaco MCP tool package for Danaco Code CLI — shared core and a single Danaco MCP server. | Python, Shell, TypeScript | 499 |
-| [danaco-api-gateway](https://github.com/DanacoOfficial/danaco-api-gateway) | Danaco API Gateway: service gateway of Danaco Code — Danaco account sign-in, model provider keys and routing to backend services. | TypeScript, Python, Shell | 30 |
+| [danaco-code-cli](https://github.com/DanacoOfficial/danaco-code-cli) | Danaco Code: terminal application and SDK of the Danaco agent runtime for Linux and Windows. | TypeScript, Python, Shell | 591 |
+| [danaco-code-mcp](https://github.com/DanacoOfficial/danaco-code-mcp) | Danaco Code MCP: single MCP server with grouped native tools, project verification engine and repository provisioning. | Python, Shell, TypeScript | 501 |
+| [danaco-api-gateway](https://github.com/DanacoOfficial/danaco-api-gateway) | Danaco API Gateway: service gateway of Danaco Code — account sign-in, model provider keys and routing to backend services. | TypeScript, Python, Shell | 32 |
 | [danaco-nurt](https://github.com/DanacoOfficial/danaco-nurt) | Danaco Nurt: a command shell and language where every change can be undone. | Rust, JavaScript, Python | 2,830 |
-| [danaco-console](https://github.com/DanacoOfficial/danaco-console) | Danaco Console: hybrid application for working with AI models — Go core, TypeScript interface, Tauri 2 shell. | Go, HTML, TypeScript | 4,374 |
-| [danaco-programs](https://github.com/DanacoOfficial/danaco-programs) | Danaco Programs: catalog of programs of the Danaco servers — registry, skills and commands (without the programs themselves). | Python, Shell, JavaScript | 886 |
+| [danaco-console](https://github.com/DanacoOfficial/danaco-console) | Danaco Console: desktop application for parallel work with several AI models — Go core, TypeScript interface, Tauri 2 shell. | Go, HTML, TypeScript | 4,374 |
+| [danaco-programs](https://github.com/DanacoOfficial/danaco-programs) | Danaco Programs: catalog of the programs available to agents on Danaco servers — registry, skills and commands. | Python, Shell, JavaScript | 886 |
 
 #### Application platforms
 
@@ -78,13 +78,13 @@ Multi-application platforms with shared identity, mail, browser, voice and assis
 
 | Repository | Scope | Stack | Commits |
 |---|---|---|--:|
-| [danaco-nexus-1.0](https://github.com/DanacoOfficial/danaco-nexus-1.0) | Danaco Nexus 1.0: main repository of the project — Nexus, Nexus One, Nexus Mail, Nexus Home and the platform. | TypeScript, Python, JavaScript | 6,328 |
-| [danaco-nexus-2.0](https://github.com/DanacoOfficial/danaco-nexus-2.0) | Danaco Nexus 2.0: main repository of the project — Nexus 2.0 applications, platform, contracts, end-to-end tests and documentation. | Python, TypeScript, JavaScript | 653 |
-| [danaco-nexus-pulse](https://github.com/DanacoOfficial/danaco-nexus-pulse) | Danaco Nexus Pulse: voice AI assistant with a live voice-reactive animation, real-time voice and text conversations and internet access. | TypeScript, Python, Shell | 106 |
-| [danaco-mail](https://github.com/DanacoOfficial/danaco-mail) | Danaco Mail: mail application — core, group and web client (monorepo). | TypeScript, CSS, JavaScript | 55 |
-| [danaco-lynx](https://github.com/DanacoOfficial/danaco-lynx) | Danaco Lynx: browser application and its AI service (monorepo). | JavaScript, Python, HTML | 216 |
-| [danaco-aio](https://github.com/DanacoOfficial/danaco-aio) | Danaco AiO: Danaco operating platform — communication, work, entertainment and tools in one shell (multi-tenant SaaS, NestJS, React, Electron). | TypeScript, CSS, Shell | 21 |
-| [danaco-too](https://github.com/DanacoOfficial/danaco-too) | Danaco Too: personal assistant of Danaco Official — Android, Windows, browser extension and core. | Python, Kotlin, TypeScript | 252 |
+| [danaco-nexus-1.0](https://github.com/DanacoOfficial/danaco-nexus-1.0) | Danaco Nexus 1.0: application platform monorepository — Nexus One browser, Nexus Mail, Nexus Home identity service, cloud storage and shared platform. | TypeScript, Python, JavaScript | 6,328 |
+| [danaco-nexus-2.0](https://github.com/DanacoOfficial/danaco-nexus-2.0) | Danaco Nexus 2.0: application platform monorepository — applications, platform services, interface contracts and end-to-end tests. | Python, TypeScript, JavaScript | 653 |
+| [danaco-nexus-pulse](https://github.com/DanacoOfficial/danaco-nexus-pulse) | Danaco Nexus Pulse: real-time voice AI assistant with voice-reactive animation, voice and text conversations and internet access. | TypeScript, Python, Shell | 106 |
+| [danaco-mail](https://github.com/DanacoOfficial/danaco-mail) | Danaco Mail: mail application — core, group features and web client (monorepository). | TypeScript, CSS, JavaScript | 55 |
+| [danaco-lynx](https://github.com/DanacoOfficial/danaco-lynx) | Danaco Lynx: browser application with its AI service (monorepository). | JavaScript, Python, HTML | 216 |
+| [danaco-aio](https://github.com/DanacoOfficial/danaco-aio) | Danaco AiO: multi-tenant operating platform for communication, work and tools — NestJS, React, Electron. | TypeScript, CSS, Shell | 21 |
+| [danaco-too](https://github.com/DanacoOfficial/danaco-too) | Danaco Too: personal assistant for Android, Windows and the browser with a shared core. | Python, Kotlin, TypeScript | 254 |
 
 #### Legal technology
 
@@ -92,10 +92,10 @@ Versioned Polish law corpus with retrieval-augmented search, legal reasoning eng
 
 | Repository | Scope | Stack | Commits |
 |---|---|---|--:|
-| [danaco-lex](https://github.com/DanacoOfficial/danaco-lex) | Danaco LEX: Polish law database — versioned legal acts, case law and commentaries as a RAG search engine. | Python, TypeScript, CSS | 570 |
-| [danaco-lex-instytucje](https://github.com/DanacoOfficial/danaco-lex-instytucje) | Danaco LEX Institutions: database of Polish public institutions — sources, assembly, search and production service (code only). | Python, HTML, Shell | 364 |
-| [danaco-core](https://github.com/DanacoOfficial/danaco-core) | Danaco Core: LexAI Pro MCP server, MCP bridges, PDF generator, assistant and the LEX database engine (monorepo). | Python, HTML, CSS | 56 |
-| [danaco-e-kancelaria](https://github.com/DanacoOfficial/danaco-e-kancelaria) | Danaco e-Kancelaria: the e-kancelaria.app application — Next.js website, Cloudflare Worker, Danaco Core LexAI Pro engine and infrastructure. | TypeScript, HTML, Python | 745 |
+| [danaco-lex](https://github.com/DanacoOfficial/danaco-lex) | Danaco LEX: versioned corpus of Polish legal acts, case law and commentaries with retrieval-augmented search. | Python, TypeScript, CSS | 570 |
+| [danaco-lex-instytucje](https://github.com/DanacoOfficial/danaco-lex-instytucje) | Danaco LEX Institutions: database of Polish public institutions — sources, assembly, search and production service. | Python, HTML, Shell | 364 |
+| [danaco-core](https://github.com/DanacoOfficial/danaco-core) | Danaco Core: legal reasoning engine with source attribution, MCP bridges, document generation and the LEX database engine. | Python, HTML, CSS | 56 |
+| [danaco-e-kancelaria](https://github.com/DanacoOfficial/danaco-e-kancelaria) | Danaco e-Kancelaria: application for law firms (e-kancelaria.app) — Next.js website, Cloudflare Worker and the Danaco Core legal reasoning engine. | TypeScript, HTML, Python | 745 |
 
 #### Infrastructure, quality and operations
 
@@ -103,11 +103,11 @@ Server configuration as code, release tooling, diagnostics, standards enforcemen
 
 | Repository | Scope | Stack | Commits |
 |---|---|---|--:|
-| danaco-config <sub>private</sub> | Danaco Config: single source of the Danaco server configuration — server management, Code CLI profiles, accounts and system prompts. | Python, Shell, C++ | 2,673 |
-| [danaco-diagnostic](https://github.com/DanacoOfficial/danaco-diagnostic) | Danaco Diagnostic: Danaco server diagnostics — resources, services, backups, scheduled tasks and alerts on the diagnostics page. | Python, JavaScript, CSS | 1,648 |
-| [danaco-standards-monitor](https://github.com/DanacoOfficial/danaco-standards-monitor) | Danaco Standards Monitor: one program checking standards, quality and compliance of Danaco agents and servers. | Go | 75 |
-| [danaco-pilot](https://github.com/DanacoOfficial/danaco-pilot) | Danaco Pilot: core of the e-Administrator (eadmin-core) with its skills — mirror of the danaco-server production setup. | JavaScript, Python, HTML | 144 |
-| [danaco-repository-template](https://github.com/DanacoOfficial/danaco-repository-template) | Danaco repository template: documents, workflows, hooks and working rules; projects are created with the GitRepositoryCreate tool. | Python, Shell | 9 |
+| danaco-config <sub>private</sub> | Danaco Config: single source of the Danaco server configuration — server management, Code CLI profiles, accounts and system prompts. | Python, Shell, C++ | 2,681 |
+| [danaco-diagnostic](https://github.com/DanacoOfficial/danaco-diagnostic) | Danaco Diagnostic: server diagnostics — resources, services, backups, scheduled tasks and alerts. | Python, JavaScript, CSS | 1,648 |
+| [danaco-standards-monitor](https://github.com/DanacoOfficial/danaco-standards-monitor) | Danaco Standards Monitor: compliance monitor for the engineering standards of Danaco agents and servers. | Go | 75 |
+| [danaco-pilot](https://github.com/DanacoOfficial/danaco-pilot) | Danaco Pilot: core of the e-Administrator with its skills for server administration. | JavaScript, Python, HTML | 144 |
+| [danaco-repository-template](https://github.com/DanacoOfficial/danaco-repository-template) | Danaco repository template: documents, workflows, hooks and working rules; projects are created with the GitRepositoryCreate tool. | Python, Shell | 11 |
 
 #### Corporate
 
@@ -115,10 +115,10 @@ Websites and organization-wide community health files.
 
 | Repository | Scope | Stack | Commits |
 |---|---|---|--:|
-| [danaco-group](https://github.com/DanacoOfficial/danaco-group) | Danaco Group: the Danaco Group website (monorepo). | HTML, CSS, JavaScript | 24 |
-| [.github](https://github.com/DanacoOfficial/.github) | Danaco Official organization profile and default community health files: SECURITY, CONTRIBUTING, CODE_OF_CONDUCT, SUPPORT, issue and pull request templates. | — | 16 |
+| [danaco-group](https://github.com/DanacoOfficial/danaco-group) | Danaco Group: website of Danaco Group (monorepository). | HTML, CSS, JavaScript | 24 |
+| [.github](https://github.com/DanacoOfficial/.github) | Danaco Official organization profile and default community health files: security policy, contribution guide, code of conduct, support, issue and pull request templates. | — | 16 |
 
-<sub>Generated 2026-12-06 from the GitHub API by `.github/scripts/profile_stats.py`; private repositories are listed by name and scope only.</sub>
+<sub>Generated 2026-12-07 from the GitHub API by `.github/scripts/profile_stats.py`; private repositories are listed by name and scope only.</sub>
 
 <!-- profile-stats:end -->
 
