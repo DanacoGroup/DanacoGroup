@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="144" viewBox="0 0 960 144" role="img" aria-label="Languages by code size">
 <style>.t{font:400 14px "Segoe UI",Helvetica,Arial,sans-serif;fill:#1f2d5a}@media (prefers-color-scheme:dark){.t{fill:#e8edf7}}</style>
 <clipPath id="r"><rect x="6" y="8" width="948" height="16" rx="8"/></clipPath><g clip-path="url(#r)">
-<rect x="6.00" y="8" width="234.02" height="16" fill="#1f2d5a"/>
-<rect x="239.52" y="8" width="212.03" height="16" fill="#1aa0dc"/>
-<rect x="451.05" y="8" width="201.99" height="16" fill="#f5c400"/>
-<rect x="652.54" y="8" width="101.58" height="16" fill="#2f6fb5"/>
+<rect x="6.00" y="8" width="234.03" height="16" fill="#1f2d5a"/>
+<rect x="239.53" y="8" width="212.03" height="16" fill="#1aa0dc"/>
+<rect x="451.06" y="8" width="201.99" height="16" fill="#f5c400"/>
+<rect x="652.55" y="8" width="101.58" height="16" fill="#2f6fb5"/>
 <rect x="753.63" y="8" width="87.67" height="16" fill="#7fc8ec"/>
 <rect x="840.80" y="8" width="65.20" height="16" fill="#3d4f80"/>
 <rect x="905.50" y="8" width="18.17" height="16" fill="#9aa7c2"/>
