@@ -1,17 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="144" viewBox="0 0 960 144" role="img" aria-label="Languages by code size">
 <style>.t{font:400 14px "Segoe UI",Helvetica,Arial,sans-serif;fill:#1f2d5a}@media (prefers-color-scheme:dark){.t{fill:#e8edf7}}</style>
 <clipPath id="r"><rect x="6" y="8" width="948" height="16" rx="8"/></clipPath><g clip-path="url(#r)">
-<rect x="6.00" y="8" width="239.35" height="16" fill="#1f2d5a"/>
-<rect x="244.85" y="8" width="213.12" height="16" fill="#1aa0dc"/>
-<rect x="457.47" y="8" width="211.63" height="16" fill="#f5c400"/>
-<rect x="668.61" y="8" width="101.93" height="16" fill="#2f6fb5"/>
-<rect x="770.04" y="8" width="66.10" height="16" fill="#7fc8ec"/>
-<rect x="835.64" y="8" width="65.63" height="16" fill="#3d4f80"/>
-<rect x="900.77" y="8" width="19.42" height="16" fill="#9aa7c2"/>
-<rect x="919.69" y="8" width="14.28" height="16" fill="#d9a400"/>
-<rect x="933.48" y="8" width="5.15" height="16" fill="#0e6e9c"/>
-<rect x="938.12" y="8" width="5.07" height="16" fill="#c5cde0"/>
-<rect x="942.69" y="8" width="11.81" height="16" fill="#e4e8f0"/>
+<rect x="6.00" y="8" width="239.59" height="16" fill="#1f2d5a"/>
+<rect x="245.09" y="8" width="213.02" height="16" fill="#1aa0dc"/>
+<rect x="457.61" y="8" width="211.53" height="16" fill="#f5c400"/>
+<rect x="668.64" y="8" width="101.88" height="16" fill="#2f6fb5"/>
+<rect x="770.02" y="8" width="66.07" height="16" fill="#7fc8ec"/>
+<rect x="835.59" y="8" width="65.60" height="16" fill="#3d4f80"/>
+<rect x="900.69" y="8" width="19.44" height="16" fill="#9aa7c2"/>
+<rect x="919.64" y="8" width="14.28" height="16" fill="#d9a400"/>
+<rect x="933.41" y="8" width="5.14" height="16" fill="#0e6e9c"/>
+<rect x="938.06" y="8" width="5.07" height="16" fill="#c5cde0"/>
+<rect x="942.62" y="8" width="11.88" height="16" fill="#e4e8f0"/>
 </g>
 <circle cx="16" cy="47" r="6" fill="#1f2d5a"/>
 <text class="t" x="30" y="52">Python 25.2%</text>
