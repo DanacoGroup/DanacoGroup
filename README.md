@@ -103,7 +103,7 @@ Server configuration as code, release tooling, diagnostics, standards enforcemen
 
 | Repository | Scope | Stack | Commits |
 |---|---|---|--:|
-| danaco-config <sub>private</sub> | Danaco Config: single source of the Danaco server configuration — server management, Code CLI profiles, accounts and system prompts. | Python, Shell, C++ | 2,913 |
+| danaco-config <sub>private</sub> | Danaco Config: single source of the Danaco server configuration — server management, Code CLI profiles, accounts and system prompts. | Python, Shell, C++ | 2,915 |
 | [danaco-diagnostic](https://github.com/DanacoOfficial/danaco-diagnostic) | Danaco Diagnostic: Server diagnostics: resources, services, backups, scheduled tasks and alerts on one page. Product page; source code is private. | — | 1 |
 | [danaco-standards-monitor](https://github.com/DanacoOfficial/danaco-standards-monitor) | Danaco Standards Monitor: One program that checks standards, quality and compliance of AI agents and servers. Product page; source code is private. | — | 1 |
 | [danaco-pilot](https://github.com/DanacoOfficial/danaco-pilot) | Danaco Pilot: The e-Administrator: an AI office administrator with an office hub, document scanning and a mobile app. Product page; source code is private. | — | 1 |
@@ -142,7 +142,7 @@ Websites and organization-wide community health files.
 | danaco-standards-monitor-src <sub>private</sub> | Danaco Standards Monitor: compliance monitor for the engineering standards of Danaco agents and servers. | Go | 77 |
 | danaco-too-src <sub>private</sub> | Danaco Too: personal assistant for Android, Windows and the browser with a shared core. | Python, Kotlin, TypeScript | 297 |
 
-<sub>Generated 2026-12-20 from the GitHub API by `.github/scripts/profile_stats.py`; private repositories are listed by name and scope only.</sub>
+<sub>Generated 2026-12-21 from the GitHub API by `.github/scripts/profile_stats.py`; private repositories are listed by name and scope only.</sub>
 
 <!-- profile-stats:end -->
 
