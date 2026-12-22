@@ -12,7 +12,7 @@ Environment:
     STATS_TOKEN   token with read access to the organization repositories (required)
     STATS_ORG     organization login (default DanacoOfficial)
     STATS_ROOT    repository root (default: two levels above this file)
-Catalog: ``profile/catalog.json`` assigns repositories to domains; repositories outside the catalog go to "Other".
+The section holds totals only; names and descriptions of private repositories are never written to the public profile.
 """
 from __future__ import annotations
 
@@ -37,8 +37,7 @@ query($org: String!, $cursor: String) {
     repositories(first: 50, after: $cursor, orderBy: {field: PUSHED_AT, direction: DESC}) {
       pageInfo { hasNextPage endCursor }
       nodes {
-        name description url isPrivate isArchived isFork pushedAt diskUsage
-        primaryLanguage { name }
+        isArchived isFork
         languages(first: 20) { edges { size node { name } } }
         defaultBranchRef { target { ... on Commit { history { totalCount } } } }
       }
@@ -148,35 +147,6 @@ def svg_languages(totals: list[tuple[str, int]]) -> str:
     return "\n".join(parts)
 
 
-def catalog_section(repos: list[dict]) -> list[str]:
-    catalog = json.loads((ROOT / "profile" / "catalog.json").read_text(encoding="utf-8"))
-    by_name = {repo["name"]: repo for repo in repos if not repo["isArchived"]}
-    placed: set[str] = set()
-    lines: list[str] = []
-    for group in catalog["groups"]:
-        members = [by_name[name] for name in group["repositories"] if name in by_name]
-        if not members:
-            continue
-        lines += ["", f"#### {group['title']}", "", group["summary"], "",
-                  "| Repository | Scope | Stack | Commits |", "|---|---|---|--:|"]
-        for repo in members:
-            placed.add(repo["name"])
-            lines.append(row(repo))
-    others = [repo for name, repo in by_name.items() if name not in placed and name not in catalog.get("hidden", [])]
-    if others:
-        lines += ["", "#### Other", "", "| Repository | Scope | Stack | Commits |", "|---|---|---|--:|"]
-        lines += [row(repo) for repo in sorted(others, key=lambda item: item["name"])]
-    return lines
-
-
-def row(repo: dict) -> str:
-    edges = sorted(repo["languages"]["edges"], key=lambda edge: -edge["size"])[:3]
-    stack = ", ".join(edge["node"]["name"] for edge in edges) or "—"
-    name = f"[{repo['name']}]({repo['url']})" if not repo["isPrivate"] else f"{repo['name']} <sub>private</sub>"
-    scope = (repo["description"] or "").replace("|", "\\|")
-    return f"| {name} | {scope} | {stack} | {number(commits(repo))} |"
-
-
 def main() -> None:
     repos = repositories()
     year, quarter = contributions(365), contributions(90)
@@ -199,12 +169,9 @@ def main() -> None:
     (assets / "languages.svg").write_text(svg_languages(totals) + "\n", encoding="utf-8")
     today = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")
     section = [START, "", '<img src="assets/metrics.svg" alt="Engineering metrics" width="100%">', "",
-               "**Languages by code size across the organization**", "",
+               "**Languages by code size**", "",
                '<img src="assets/languages.svg" alt="Languages by code size" width="100%">', "",
-               "### Repository catalog"]
-    section += catalog_section(active)
-    section += ["", f"<sub>Generated {today} from the GitHub API by `.github/scripts/profile_stats.py`; "
-                "private repositories are listed by name and scope only.</sub>", "", END]
+               f"<sub>As of {today}, all repositories of Danaco Official.</sub>", "", END]
     readme = ROOT / "README.md"
     text = readme.read_text(encoding="utf-8")
     head, _, rest = text.partition(START)
