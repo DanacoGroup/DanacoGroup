@@ -209,8 +209,7 @@ def main() -> None:
                '<img src="assets/languages.svg" alt="Languages by code size" width="100%">', "",
                "### Repository catalog"]
     section += catalog_section(active)
-    section += ["", "The total also includes internal repositories that are not listed here.", "", f"<sub>Generated {today} from the GitHub API by `.github/scripts/profile_stats.py`; "
-                "private repositories are listed by name and scope only.</sub>", "", END]
+    section += ["", "The total also includes internal repositories that are not listed here.", "", f"<sub>Generated {today} from the GitHub API by `.github/scripts/profile_stats.py`.</sub>", "", END]
     readme = ROOT / "README.md"
     text = readme.read_text(encoding="utf-8")
     head, _, rest = text.partition(START)
