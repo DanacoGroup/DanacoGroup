@@ -80,6 +80,7 @@ Multi-application platforms with shared identity, mail, browser, voice and assis
 | [danaco-lynx](https://github.com/DanacoOfficial/danaco-lynx) | Danaco Lynx: A company web browser on the Chromium engine with a built-in Danaco AI assistant. Product page; source code is private. | JavaScript, Python, HTML | 222 |
 | [danaco-aio](https://github.com/DanacoOfficial/danaco-aio) | Danaco AiO: An operating platform that brings communication, work, entertainment and tools into one shell. Product page; source code is private. | TypeScript, CSS, Shell | 27 |
 | [danaco-too](https://github.com/DanacoOfficial/danaco-too) | Danaco Too: A personal AI assistant with apps for Android and Windows, a browser extension and a secure core. Product page; source code is private. | Python, Kotlin, TypeScript | 305 |
+| [danaco-hotels](https://github.com/DanacoOfficial/danaco-hotels) | Danaco Hotels: hotel platform for Imperis Hotels — brand website, direct booking, property management, channel manager, CRM and a guest app for Android, in Polish, English and German. Product page; source code is private. | TypeScript, Python, Shell | 58 |
 
 #### Legal technology
 
@@ -98,7 +99,6 @@ Server configuration as code, release tooling, the e-Administrator and the repos
 
 | Repository | Scope | Stack | Commits |
 |---|---|---|--:|
-| danaco-config <sub>private</sub> | Danaco Config: single source of the Danaco server configuration — server management, Code CLI profiles, accounts and system prompts. | Python, Shell, C++ | 3,089 |
 | [danaco-pilot](https://github.com/DanacoOfficial/danaco-pilot) | Danaco Pilot: The e-Administrator: an AI office administrator with an office hub, document scanning and a mobile app. Product page; source code is private. | JavaScript, Python, HTML | 164 |
 | [danaco-repository-template](https://github.com/DanacoOfficial/danaco-repository-template) | Danaco repository template: documents, hooks and working rules; projects are created with the GitRepository tool. | Python, Shell | 15 |
 
@@ -111,15 +111,9 @@ Websites and organization-wide community health files.
 | [danaco-group](https://github.com/DanacoOfficial/danaco-group) | Danaco Group: website of Danaco Group (monorepository). | HTML, CSS, JavaScript | 30 |
 | [.github](https://github.com/DanacoOfficial/.github) | Danaco Official organization profile and default community health files: security policy, contribution guide, code of conduct, support, issue and pull request templates. | — | 26 |
 
-#### Other
-
-| Repository | Scope | Stack | Commits |
-|---|---|---|--:|
-| [danaco-hotels](https://github.com/DanacoOfficial/danaco-hotels) | Danaco Hotels: hotel platform for Imperis Hotels — brand website, direct booking, property management, channel manager, CRM and a guest app for Android, in Polish, English and German. Product page; source code is private. | TypeScript, Python, Shell | 58 |
-
 The total also includes internal repositories that are not listed here.
 
-<sub>Generated 2026-12-22 from the GitHub API by `.github/scripts/profile_stats.py`; private repositories are listed by name and scope only.</sub>
+<sub>Generated 2026-12-22 from the GitHub API by `.github/scripts/profile_stats.py`.</sub>
 
 <!-- profile-stats:end -->
 
