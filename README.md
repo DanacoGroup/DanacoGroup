@@ -5,145 +5,87 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-  <img src="assets/banner.png" alt="Dariusz Naharnowicz, founder and lead engineer of Danaco Group: programming languages, AI agent runtimes, legal-tech and platforms" width="100%">
+  <img src="assets/banner.png" alt="Dariusz Naharnowicz, Founder and President of Danaco Group" width="100%">
 </picture>
 
-**Founder and President of Danaco Group · Lead engineer of [Danaco Official](https://github.com/DanacoOfficial)**
+**Founder and President of Danaco Group**
 
-[www.danaco-group.pl](https://www.danaco-group.pl) · Cieszyn, Poland · Tallinn, Estonia
+[www.danaco-group.pl](https://www.danaco-group.pl) · [Danaco Official](https://github.com/DanacoOfficial) · Cieszyn, Poland · Tallinn, Estonia
 
 </div>
 
 ---
 
-## Profile
+## About me
 
-I lead the engineering of Danaco Group and write a substantial part of its code. The work spans programming-language
-and shell design, AI agent runtimes, developer tooling, legal information systems and multi-application platforms,
-from architecture and contracts to release engineering and server operations. Every product is developed in the
-[Danaco Official](https://github.com/DanacoOfficial) organization under one engineering standard; the repository
-catalog below is generated daily from that organization.
+I founded Danaco Group and lead the development of its software. We build tools for developers and AI agents,
+applications for everyday business, and legal technology for the Polish market.
 
-The principle that governs the products comes from legal technology: **the human decides, the system supports**.
-AI agents perform the work; decisions, approvals and accountability remain with people.
+One principle guides every product: **the human decides, the system supports.** AI does the work; decisions and
+responsibility stay with people.
 
-## Engineering domains
+## Featured: Danaco Nurt
 
-| Domain | Scope of work |
+[**Danaco Nurt**](https://github.com/DanacoOfficial/danaco-nurt) is an open-source command shell and language, written
+in Rust, where every change can be undone. It gives people and AI agents one way to work with files, text, programs and
+the system on Linux, macOS and Windows.
+
+[Website](https://nurt.danaco-group.pl) · [Source code](https://github.com/DanacoOfficial/danaco-nurt) ·
+[Releases](https://github.com/DanacoOfficial/danaco-nurt/releases) · Apache License 2.0
+
+## Products
+
+### AI and developer tools
+
+| Product | What it is |
 |---|---|
-| **Languages and shells** | [Danaco Nurt](https://github.com/DanacoOfficial/danaco-nurt): a typed, pipeline-oriented command language and shell in Rust in which every change is journaled and can be undone; the `nurt-lib` library with a C interface and bindings for Go, Python, Node.js, Java and .NET. |
-| **AI agent runtime** | Danaco Code: terminal application and SDK for autonomous agents, a single MCP server with grouped native tools, local virtual machines, a model gateway with account sign-in, and a verification engine that reports defects with file, line and column. |
-| **Application platforms** | Danaco Nexus 1.0 and 2.0: polyglot monorepositories (TypeScript, Python, C++) with an OIDC identity service, mail, a Chromium-based browser, cloud storage, shared contracts and end-to-end test suites; Nexus Pulse, a real-time voice assistant. |
-| **Legal technology** | Danaco LEX: a versioned corpus of Polish legal acts, case law and commentaries with retrieval-augmented search; Danaco Core: a legal reasoning engine that cites the source of every conclusion; [e-Kancelaria](https://e-kancelaria.app) for law firms. |
-| **Release engineering and operations** | Immutable releases built only from pushed commits, staging and production promotion without rebuilds, one-step rollback, retention policies, configuration of the servers as code, diagnostics and standards monitoring. |
+| [Danaco Code CLI](https://github.com/DanacoOfficial/danaco-code-cli) | Command-line application and SDK for AI agents on Linux and Windows |
+| [Danaco Code MCP](https://github.com/DanacoOfficial/danaco-code-mcp) | One MCP server with tools for files, shell, web, tasks and programs |
+| [Danaco Console](https://github.com/DanacoOfficial/danaco-console) | Desktop application for working with AI models |
 
-## Engineering practice
+### Business and personal applications
 
-| Area | Practice |
+| Product | What it is |
 |---|---|
-| Repository layout | One repository per product, monorepository layout by profile (`apps/`, `services/`, `packages/`, `contracts/`, `deploy/`, `tests/`, `docs/`) |
-| Change flow | Trunk-based development, short-lived branches, pull requests merged only through a merge queue |
-| Commits and versions | Conventional Commits 1.0.0 with DCO sign-off, Semantic Versioning 2.0.0, changelog per release |
-| Verification | Own verification infrastructure instead of hosted CI: verification engine before every push and merge, contract tests, integration and end-to-end suites, secret scanning in history |
-| Security | Dependabot in every repository; secret scanning with push protection in public repositories; private vulnerability reporting |
+| [Danaco Nexus 1.0](https://github.com/DanacoOfficial/danaco-nexus-1.0) | AI work assistant with accounts, e-mail and a synchronised browser |
+| [Danaco Nexus 2.0](https://github.com/DanacoOfficial/danaco-nexus-2.0) | One account for AI chat, cloud storage, AI studios and the Nexus One browser |
+| [Nexus Pulse](https://github.com/DanacoOfficial/danaco-nexus-pulse) | Voice AI assistant with a live, voice-reactive interface |
+| [Danaco Mail](https://github.com/DanacoOfficial/danaco-mail) | E-mail for companies, with group features and a web client |
+| [Danaco Lynx](https://github.com/DanacoOfficial/danaco-lynx) | Company web browser on Chromium with a built-in AI assistant |
+| [Danaco AiO](https://github.com/DanacoOfficial/danaco-aio) | Communication, work, entertainment and tools in one place |
+| [Danaco Too](https://github.com/DanacoOfficial/danaco-too) | Personal AI assistant for Android, Windows and the browser |
+| [Danaco Pilot](https://github.com/DanacoOfficial/danaco-pilot) | AI office administrator with document scanning and a mobile app |
+| [Danaco Hotels](https://github.com/DanacoOfficial/danaco-hotels) | Hotel platform built for our own brand, Imperis Hotels |
 
-## Engineering at a glance
+### Legal technology
+
+| Product | What it is |
+|---|---|
+| [e-Kancelaria](https://github.com/DanacoOfficial/danaco-e-kancelaria) | Application for law firms: [e-kancelaria.app](https://e-kancelaria.app) |
+| [Danaco LEX](https://github.com/DanacoOfficial/danaco-lex) | Polish legal acts, case law and commentaries, searchable by meaning |
+| [Danaco LEX Institutions](https://github.com/DanacoOfficial/danaco-lex-instytucje) | Database of Polish public institutions with search and an API |
+| [Danaco Core](https://github.com/DanacoOfficial/danaco-core) | Legal AI that cites the source of its conclusions |
+
+Danaco Nurt is open source. The other repositories above are product pages; their source code is private.
+
+## Engineering in numbers
 
 <!-- profile-stats:start -->
 
 <img src="assets/metrics.svg" alt="Engineering metrics" width="100%">
 
-**Languages by code size across the organization**
+**Languages by code size**
 
 <img src="assets/languages.svg" alt="Languages by code size" width="100%">
 
-### Repository catalog
-
-#### Developer platform and AI agent runtime
-
-Agent runtime, terminal application, MCP tool server, model gateway, and a journaled command shell used by agents in production.
-
-| Repository | Scope | Stack | Commits |
-|---|---|---|--:|
-| [danaco-code-cli](https://github.com/DanacoOfficial/danaco-code-cli) | Danaco Code CLI: The command-line application and SDK of the Danaco Agent runtime for Linux and Windows. Product page; source code is private. | — | 1 |
-| [danaco-code-mcp](https://github.com/DanacoOfficial/danaco-code-mcp) | Danaco Code MCP: The Danaco MCP tool package for Danaco Code CLI: one MCP server with tools for files, shell, web, tasks, agents and programs. Product page; source code is private. | — | 1 |
-| [danaco-nurt](https://github.com/DanacoOfficial/danaco-nurt) | Danaco Nurt: a command shell and language where every change can be undone. | Rust, Python, Shell | 4,333 |
-| [danaco-console](https://github.com/DanacoOfficial/danaco-console) | Danaco Console: A desktop application for working with AI models: a Go core, a TypeScript interface and a Tauri 2 shell. Product page; source code is private. | — | 1 |
-
-#### Application platforms
-
-Multi-application platforms with shared identity, mail, browser, voice and assistant services, delivered as polyglot monorepositories.
-
-| Repository | Scope | Stack | Commits |
-|---|---|---|--:|
-| [danaco-nexus-1.0](https://github.com/DanacoOfficial/danaco-nexus-1.0) | Danaco Nexus 1.0: The first generation of the Danaco Nexus product family: an AI work assistant, accounts and payments, e-mail and a browser with synchronisation. Product page; source code is private. | — | 1 |
-| [danaco-nexus-2.0](https://github.com/DanacoOfficial/danaco-nexus-2.0) | Danaco Nexus 2.0: The second generation of the Danaco Nexus platform: one account for chat with AI, cloud storage, AI studios and the Nexus One browser. Product page; source code is private. | — | 1 |
-| [danaco-nexus-pulse](https://github.com/DanacoOfficial/danaco-nexus-pulse) | Nexus Pulse: voice AI assistant with a live voice-reactive interface. Product page; source code is private. | — | 1 |
-| [danaco-mail](https://github.com/DanacoOfficial/danaco-mail) | Danaco Mail: E-mail for companies: mail core, group features and a web client. Product page; source code is private. | — | 1 |
-| [danaco-lynx](https://github.com/DanacoOfficial/danaco-lynx) | Danaco Lynx: A company web browser on the Chromium engine with a built-in Danaco AI assistant. Product page; source code is private. | — | 1 |
-| [danaco-aio](https://github.com/DanacoOfficial/danaco-aio) | Danaco AiO: An operating platform that brings communication, work, entertainment and tools into one shell. Product page; source code is private. | — | 1 |
-| [danaco-too](https://github.com/DanacoOfficial/danaco-too) | Danaco Too: A personal AI assistant with apps for Android and Windows, a browser extension and a secure core. Product page; source code is private. | — | 1 |
-
-#### Legal technology
-
-Versioned Polish law corpus with retrieval-augmented search, legal reasoning engine with source attribution and the e-Kancelaria law-firm application.
-
-| Repository | Scope | Stack | Commits |
-|---|---|---|--:|
-| [danaco-lex](https://github.com/DanacoOfficial/danaco-lex) | Danaco LEX: A database of Polish law: versioned legal acts, case law and commentaries, searchable by meaning. Product page; source code is private. | — | 1 |
-| [danaco-lex-instytucje](https://github.com/DanacoOfficial/danaco-lex-instytucje) | Danaco LEX Institutions: A database of Polish public institutions assembled from public registers, with search and an API. Product page; source code is private. | — | 1 |
-| [danaco-core](https://github.com/DanacoOfficial/danaco-core) | Danaco Core: The legal AI core of Danaco: the LexAI Pro analysis server, MCP bridges, a PDF generator and an assistant. Product page; source code is private. | — | 1 |
-| [danaco-e-kancelaria](https://github.com/DanacoOfficial/danaco-e-kancelaria) | e-kancelaria.app: An online legal office: case wizard, AI legal analysis based on Polish law and ready documents in PDF. Product page; source code is private. | — | 1 |
-
-#### Infrastructure, quality and operations
-
-Server configuration as code, release tooling, the e-Administrator and the repository template every project is created from.
-
-| Repository | Scope | Stack | Commits |
-|---|---|---|--:|
-| danaco-config <sub>private</sub> | Danaco Config: single source of the Danaco server configuration — server management, Code CLI profiles, accounts and system prompts. | Python, Shell, C++ | 3,059 |
-| [danaco-pilot](https://github.com/DanacoOfficial/danaco-pilot) | Danaco Pilot: The e-Administrator: an AI office administrator with an office hub, document scanning and a mobile app. Product page; source code is private. | — | 1 |
-| [danaco-repository-template](https://github.com/DanacoOfficial/danaco-repository-template) | Danaco repository template: documents, hooks and working rules; projects are created with the GitRepository tool. | Python, Shell | 13 |
-
-#### Corporate
-
-Websites and organization-wide community health files.
-
-| Repository | Scope | Stack | Commits |
-|---|---|---|--:|
-| [danaco-group](https://github.com/DanacoOfficial/danaco-group) | Danaco Group: website of Danaco Group (monorepository). | HTML, CSS, JavaScript | 28 |
-| [.github](https://github.com/DanacoOfficial/.github) | Danaco Official organization profile and default community health files: security policy, contribution guide, code of conduct, support, issue and pull request templates. | — | 20 |
-
-#### Other
-
-| Repository | Scope | Stack | Commits |
-|---|---|---|--:|
-| danaco-aio-kvm <sub>private</sub> | Danaco AiO: multi-tenant operating platform for communication, work and tools — NestJS, React, Electron. | TypeScript, CSS, Shell | 25 |
-| danaco-code-cli-kvm <sub>private</sub> | Danaco Code CLI: command-line application and software development kit of the Danaco Agent runtime for Linux and Windows. Models, endpoints and paths are configured through environment variables. | Python, Shell | 1 |
-| danaco-code-mcp-kvm <sub>private</sub> | Danaco Code MCP: single MCP server with grouped native tools, project verification engine and repository provisioning. | Python, Shell, TypeScript | 601 |
-| danaco-console-kvm <sub>private</sub> | Danaco Console: desktop application for parallel work with several AI models — Go core, TypeScript interface, Tauri 2 shell. | Go, HTML, TypeScript | 4,376 |
-| danaco-core-kvm <sub>private</sub> | Danaco Core: legal reasoning engine with source attribution, MCP bridges, document generation and the LEX database engine. | Python, HTML, CSS | 58 |
-| danaco-e-kancelaria-kvm <sub>private</sub> | Danaco e-Kancelaria: application for law firms (e-kancelaria.app) — Next.js website, Cloudflare Worker and the Danaco Core legal reasoning engine. | TypeScript, HTML, Python | 747 |
-| [danaco-hotels](https://github.com/DanacoOfficial/danaco-hotels) | Danaco Hotels: hotel platform for Imperis Hotels — brand website, direct booking, property management, channel manager, CRM and a guest app for Android, in Polish, English and German. Product page; source code is private. | Python, Shell | 13 |
-| danaco-hotels-kvm <sub>private</sub> | Danaco Hotels: hotel platform monorepository for Imperis Hotels — brand website and booking engine, property management system, channel manager, CRM, guest Android app, AI concierge and design system. | TypeScript, Python, Shell | 58 |
-| danaco-lex-instytucje-kvm <sub>private</sub> | Danaco LEX Institutions: database of Polish public institutions — sources, assembly, search and production service. | Python, HTML, Shell | 366 |
-| danaco-lex-kvm <sub>private</sub> | Danaco LEX: versioned corpus of Polish legal acts, case law and commentaries with retrieval-augmented search. | Python, TypeScript, CSS | 574 |
-| danaco-lynx-kvm <sub>private</sub> | Danaco Lynx: browser application with its AI service (monorepository). | JavaScript, Python, HTML | 220 |
-| danaco-mail-kvm <sub>private</sub> | Danaco Mail: mail application — core, group features and web client (monorepository). | TypeScript, CSS, JavaScript | 59 |
-| danaco-nexus-1.0-kvm <sub>private</sub> | Danaco Nexus 1.0: application platform monorepository — Nexus One browser, Nexus Mail, Nexus Home identity service, cloud storage and shared platform. | TypeScript, Python, JavaScript | 6,345 |
-| danaco-nexus-2.0-kvm <sub>private</sub> | Danaco Nexus 2.0: application platform monorepository — applications, platform services, interface contracts and end-to-end tests. | Python, TypeScript, JavaScript | 773 |
-| danaco-nexus-pulse-kvm <sub>private</sub> | Danaco Nexus Pulse: real-time voice AI assistant with voice-reactive animation, voice and text conversations and internet access. | TypeScript, Python, Shell | 112 |
-| danaco-pilot-kvm <sub>private</sub> | Danaco Pilot: core of the e-Administrator with its skills for server administration. | JavaScript, Python, HTML | 160 |
-| danaco-too-kvm <sub>private</sub> | Danaco Too: personal assistant for Android, Windows and the browser with a shared core. | Python, Kotlin, TypeScript | 305 |
-
-<sub>Generated 2026-12-22 from the GitHub API by `.github/scripts/profile_stats.py`; private repositories are listed by name and scope only.</sub>
+<sub>As of 2026-12-22, all repositories of Danaco Official.</sub>
 
 <!-- profile-stats:end -->
 
 ## Contact
 
-Business and investor relations: [www.danaco-group.pl](https://www.danaco-group.pl) · technology and support:
-support@danaco-group.pl
+Business, investment and partnerships: [www.danaco-group.pl](https://www.danaco-group.pl)<br>
+Technology and support: [support@danaco-group.pl](mailto:support@danaco-group.pl)
 
 ---
 
