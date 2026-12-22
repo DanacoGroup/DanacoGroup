@@ -67,7 +67,6 @@ Agent runtime, terminal application, MCP tool server, model gateway, a journaled
 |---|---|---|--:|
 | [danaco-code-cli](https://github.com/DanacoOfficial/danaco-code-cli) | Danaco Code CLI: The command-line application and SDK of the Danaco Agent runtime for Linux and Windows. Product page; source code is private. | — | 1 |
 | [danaco-code-mcp](https://github.com/DanacoOfficial/danaco-code-mcp) | Danaco Code MCP: The Danaco MCP tool package for Danaco Code CLI: one MCP server with tools for files, shell, web, tasks, agents and programs. Product page; source code is private. | — | 1 |
-| [danaco-api-gateway](https://github.com/DanacoOfficial/danaco-api-gateway) | Danaco API Gateway: The service gateway of Danaco Code: Danaco account sign-in, model provider keys and routing to backend services. Product page; source code is private. | — | 1 |
 | [danaco-nurt](https://github.com/DanacoOfficial/danaco-nurt) | Danaco Nurt: a command shell and language where every change can be undone. | Rust, Python, Shell | 4,333 |
 | [danaco-console](https://github.com/DanacoOfficial/danaco-console) | Danaco Console: A desktop application for working with AI models: a Go core, a TypeScript interface and a Tauri 2 shell. Product page; source code is private. | — | 1 |
 | [danaco-programs](https://github.com/DanacoOfficial/danaco-programs) | Danaco Programs: The catalogue of programs available on Danaco servers: registry, skills and commands. Product page; source code is private. | — | 1 |
@@ -123,7 +122,6 @@ Websites and organization-wide community health files.
 | Repository | Scope | Stack | Commits |
 |---|---|---|--:|
 | danaco-aio-src <sub>private</sub> | Danaco AiO: multi-tenant operating platform for communication, work and tools — NestJS, React, Electron. | TypeScript, CSS, Shell | 25 |
-| danaco-api-gateway-src <sub>private</sub> | Danaco API Gateway: service gateway of Danaco Code — account sign-in, model provider keys and routing to backend services. | TypeScript, Python, Shell | 36 |
 | danaco-code-cli-src <sub>private</sub> | Danaco Code CLI: command-line application and software development kit of the Danaco Agent runtime for Linux and Windows. Models, endpoints and paths are configured through environment variables. | Python, Shell | 1 |
 | danaco-code-mcp-src <sub>private</sub> | Danaco Code MCP: single MCP server with grouped native tools, project verification engine and repository provisioning. | Python, Shell, TypeScript | 601 |
 | danaco-console-src <sub>private</sub> | Danaco Console: desktop application for parallel work with several AI models — Go core, TypeScript interface, Tauri 2 shell. | Go, HTML, TypeScript | 4,376 |
