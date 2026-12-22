@@ -164,7 +164,10 @@ def catalog_section(repos: list[dict]) -> list[str]:
         for repo in members:
             placed.add(repo["name"])
             lines.append(row(repo, by_name))
-    others = [repo for name, repo in by_name.items() if name not in placed and name not in catalog.get("hidden", [])]
+    # A source repository with a public product page is already counted in the row of that page.
+    sources = {name + SOURCE_SUFFIX for name in by_name}
+    skipped = placed | sources | set(catalog.get("hidden", []))
+    others = [repo for name, repo in by_name.items() if name not in skipped]
     if others:
         lines += ["", "#### Other", "", "| Repository | Scope | Stack | Commits |", "|---|---|---|--:|"]
         lines += [row(repo, by_name) for repo in sorted(others, key=lambda item: item["name"])]
@@ -206,7 +209,7 @@ def main() -> None:
                '<img src="assets/languages.svg" alt="Languages by code size" width="100%">', "",
                "### Repository catalog"]
     section += catalog_section(active)
-    section += ["", f"<sub>Generated {today} from the GitHub API by `.github/scripts/profile_stats.py`; "
+    section += ["", "The total also includes internal repositories that are not listed here.", "", f"<sub>Generated {today} from the GitHub API by `.github/scripts/profile_stats.py`; "
                 "private repositories are listed by name and scope only.</sub>", "", END]
     readme = ROOT / "README.md"
     text = readme.read_text(encoding="utf-8")
