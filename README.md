@@ -61,7 +61,7 @@ AI agents perform the work; decisions, approvals and accountability remain with 
 
 #### Developer platform and AI agent runtime
 
-Agent runtime, terminal application, MCP tool server, model gateway, a journaled command shell and the program catalog used by agents in production.
+Agent runtime, terminal application, MCP tool server, model gateway, and a journaled command shell used by agents in production.
 
 | Repository | Scope | Stack | Commits |
 |---|---|---|--:|
@@ -69,7 +69,6 @@ Agent runtime, terminal application, MCP tool server, model gateway, a journaled
 | [danaco-code-mcp](https://github.com/DanacoOfficial/danaco-code-mcp) | Danaco Code MCP: The Danaco MCP tool package for Danaco Code CLI: one MCP server with tools for files, shell, web, tasks, agents and programs. Product page; source code is private. | — | 1 |
 | [danaco-nurt](https://github.com/DanacoOfficial/danaco-nurt) | Danaco Nurt: a command shell and language where every change can be undone. | Rust, Python, Shell | 4,333 |
 | [danaco-console](https://github.com/DanacoOfficial/danaco-console) | Danaco Console: A desktop application for working with AI models: a Go core, a TypeScript interface and a Tauri 2 shell. Product page; source code is private. | — | 1 |
-| [danaco-programs](https://github.com/DanacoOfficial/danaco-programs) | Danaco Programs: The catalogue of programs available on Danaco servers: registry, skills and commands. Product page; source code is private. | — | 1 |
 
 #### Application platforms
 
@@ -98,13 +97,11 @@ Versioned Polish law corpus with retrieval-augmented search, legal reasoning eng
 
 #### Infrastructure, quality and operations
 
-Server configuration as code, release tooling, diagnostics, standards enforcement and the repository template every project is created from.
+Server configuration as code, release tooling, the e-Administrator and the repository template every project is created from.
 
 | Repository | Scope | Stack | Commits |
 |---|---|---|--:|
 | danaco-config <sub>private</sub> | Danaco Config: single source of the Danaco server configuration — server management, Code CLI profiles, accounts and system prompts. | Python, Shell, C++ | 3,059 |
-| [danaco-diagnostic](https://github.com/DanacoOfficial/danaco-diagnostic) | Danaco Diagnostic: Server diagnostics: resources, services, backups, scheduled tasks and alerts on one page. Product page; source code is private. | — | 1 |
-| [danaco-standards-monitor](https://github.com/DanacoOfficial/danaco-standards-monitor) | Danaco Standards Monitor: One program that checks standards, quality and compliance of AI agents and servers. Product page; source code is private. | — | 1 |
 | [danaco-pilot](https://github.com/DanacoOfficial/danaco-pilot) | Danaco Pilot: The e-Administrator: an AI office administrator with an office hub, document scanning and a mobile app. Product page; source code is private. | — | 1 |
 | [danaco-repository-template](https://github.com/DanacoOfficial/danaco-repository-template) | Danaco repository template: documents, hooks and working rules; projects are created with the GitRepository tool. | Python, Shell | 13 |
 
@@ -121,26 +118,23 @@ Websites and organization-wide community health files.
 
 | Repository | Scope | Stack | Commits |
 |---|---|---|--:|
-| danaco-aio-src <sub>private</sub> | Danaco AiO: multi-tenant operating platform for communication, work and tools — NestJS, React, Electron. | TypeScript, CSS, Shell | 25 |
-| danaco-code-cli-src <sub>private</sub> | Danaco Code CLI: command-line application and software development kit of the Danaco Agent runtime for Linux and Windows. Models, endpoints and paths are configured through environment variables. | Python, Shell | 1 |
-| danaco-code-mcp-src <sub>private</sub> | Danaco Code MCP: single MCP server with grouped native tools, project verification engine and repository provisioning. | Python, Shell, TypeScript | 601 |
-| danaco-console-src <sub>private</sub> | Danaco Console: desktop application for parallel work with several AI models — Go core, TypeScript interface, Tauri 2 shell. | Go, HTML, TypeScript | 4,376 |
-| danaco-core-src <sub>private</sub> | Danaco Core: legal reasoning engine with source attribution, MCP bridges, document generation and the LEX database engine. | Python, HTML, CSS | 58 |
-| danaco-diagnostic-src <sub>private</sub> | Danaco Diagnostic: server diagnostics — resources, services, backups, scheduled tasks and alerts. | Python, JavaScript, CSS | 1,670 |
-| danaco-e-kancelaria-src <sub>private</sub> | Danaco e-Kancelaria: application for law firms (e-kancelaria.app) — Next.js website, Cloudflare Worker and the Danaco Core legal reasoning engine. | TypeScript, HTML, Python | 747 |
+| danaco-aio-kvm <sub>private</sub> | Danaco AiO: multi-tenant operating platform for communication, work and tools — NestJS, React, Electron. | TypeScript, CSS, Shell | 25 |
+| danaco-code-cli-kvm <sub>private</sub> | Danaco Code CLI: command-line application and software development kit of the Danaco Agent runtime for Linux and Windows. Models, endpoints and paths are configured through environment variables. | Python, Shell | 1 |
+| danaco-code-mcp-kvm <sub>private</sub> | Danaco Code MCP: single MCP server with grouped native tools, project verification engine and repository provisioning. | Python, Shell, TypeScript | 601 |
+| danaco-console-kvm <sub>private</sub> | Danaco Console: desktop application for parallel work with several AI models — Go core, TypeScript interface, Tauri 2 shell. | Go, HTML, TypeScript | 4,376 |
+| danaco-core-kvm <sub>private</sub> | Danaco Core: legal reasoning engine with source attribution, MCP bridges, document generation and the LEX database engine. | Python, HTML, CSS | 58 |
+| danaco-e-kancelaria-kvm <sub>private</sub> | Danaco e-Kancelaria: application for law firms (e-kancelaria.app) — Next.js website, Cloudflare Worker and the Danaco Core legal reasoning engine. | TypeScript, HTML, Python | 747 |
 | [danaco-hotels](https://github.com/DanacoOfficial/danaco-hotels) | Danaco Hotels: hotel platform for Imperis Hotels — brand website, direct booking, property management, channel manager, CRM and a guest app for Android, in Polish, English and German. Product page; source code is private. | Python, Shell | 13 |
-| danaco-hotels-src <sub>private</sub> | Danaco Hotels: hotel platform monorepository for Imperis Hotels — brand website and booking engine, property management system, channel manager, CRM, guest Android app, AI concierge and design system. | TypeScript, Python, Shell | 58 |
-| danaco-lex-instytucje-src <sub>private</sub> | Danaco LEX Institutions: database of Polish public institutions — sources, assembly, search and production service. | Python, HTML, Shell | 366 |
-| danaco-lex-src <sub>private</sub> | Danaco LEX: versioned corpus of Polish legal acts, case law and commentaries with retrieval-augmented search. | Python, TypeScript, CSS | 574 |
-| danaco-lynx-src <sub>private</sub> | Danaco Lynx: browser application with its AI service (monorepository). | JavaScript, Python, HTML | 220 |
-| danaco-mail-src <sub>private</sub> | Danaco Mail: mail application — core, group features and web client (monorepository). | TypeScript, CSS, JavaScript | 59 |
-| danaco-nexus-1.0-src <sub>private</sub> | Danaco Nexus 1.0: application platform monorepository — Nexus One browser, Nexus Mail, Nexus Home identity service, cloud storage and shared platform. | TypeScript, Python, JavaScript | 6,345 |
-| danaco-nexus-2.0-src <sub>private</sub> | Danaco Nexus 2.0: application platform monorepository — applications, platform services, interface contracts and end-to-end tests. | Python, TypeScript, JavaScript | 773 |
-| danaco-nexus-pulse-src <sub>private</sub> | Danaco Nexus Pulse: real-time voice AI assistant with voice-reactive animation, voice and text conversations and internet access. | TypeScript, Python, Shell | 112 |
-| danaco-pilot-src <sub>private</sub> | Danaco Pilot: core of the e-Administrator with its skills for server administration. | JavaScript, Python, HTML | 160 |
-| danaco-programs-src <sub>private</sub> | Danaco Programs: catalog of the programs available to agents on Danaco servers — registry, skills and commands. | Python, Shell, JavaScript | 931 |
-| danaco-standards-monitor-src <sub>private</sub> | Danaco Standards Monitor: compliance monitor for the engineering standards of Danaco agents and servers. | Go | 77 |
-| danaco-too-src <sub>private</sub> | Danaco Too: personal assistant for Android, Windows and the browser with a shared core. | Python, Kotlin, TypeScript | 305 |
+| danaco-hotels-kvm <sub>private</sub> | Danaco Hotels: hotel platform monorepository for Imperis Hotels — brand website and booking engine, property management system, channel manager, CRM, guest Android app, AI concierge and design system. | TypeScript, Python, Shell | 58 |
+| danaco-lex-instytucje-kvm <sub>private</sub> | Danaco LEX Institutions: database of Polish public institutions — sources, assembly, search and production service. | Python, HTML, Shell | 366 |
+| danaco-lex-kvm <sub>private</sub> | Danaco LEX: versioned corpus of Polish legal acts, case law and commentaries with retrieval-augmented search. | Python, TypeScript, CSS | 574 |
+| danaco-lynx-kvm <sub>private</sub> | Danaco Lynx: browser application with its AI service (monorepository). | JavaScript, Python, HTML | 220 |
+| danaco-mail-kvm <sub>private</sub> | Danaco Mail: mail application — core, group features and web client (monorepository). | TypeScript, CSS, JavaScript | 59 |
+| danaco-nexus-1.0-kvm <sub>private</sub> | Danaco Nexus 1.0: application platform monorepository — Nexus One browser, Nexus Mail, Nexus Home identity service, cloud storage and shared platform. | TypeScript, Python, JavaScript | 6,345 |
+| danaco-nexus-2.0-kvm <sub>private</sub> | Danaco Nexus 2.0: application platform monorepository — applications, platform services, interface contracts and end-to-end tests. | Python, TypeScript, JavaScript | 773 |
+| danaco-nexus-pulse-kvm <sub>private</sub> | Danaco Nexus Pulse: real-time voice AI assistant with voice-reactive animation, voice and text conversations and internet access. | TypeScript, Python, Shell | 112 |
+| danaco-pilot-kvm <sub>private</sub> | Danaco Pilot: core of the e-Administrator with its skills for server administration. | JavaScript, Python, HTML | 160 |
+| danaco-too-kvm <sub>private</sub> | Danaco Too: personal assistant for Android, Windows and the browser with a shared core. | Python, Kotlin, TypeScript | 305 |
 
 <sub>Generated 2026-12-22 from the GitHub API by `.github/scripts/profile_stats.py`; private repositories are listed by name and scope only.</sub>
 
