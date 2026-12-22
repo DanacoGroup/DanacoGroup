@@ -115,23 +115,9 @@ Websites and organization-wide community health files.
 
 | Repository | Scope | Stack | Commits |
 |---|---|---|--:|
-| danaco-aio-kvm <sub>private</sub> | Danaco AiO: multi-tenant operating platform for communication, work and tools — NestJS, React, Electron. | TypeScript, CSS, Shell | 27 |
-| danaco-code-cli-kvm <sub>private</sub> | Danaco Code CLI: command-line application and software development kit of the Danaco Agent runtime for Linux and Windows. Models, endpoints and paths are configured through environment variables. | Python, Shell | 1 |
-| danaco-code-mcp-kvm <sub>private</sub> | Danaco Code MCP: single MCP server with grouped native tools, project verification engine and repository provisioning. | Python, Shell, TypeScript | 613 |
-| danaco-console-kvm <sub>private</sub> | Danaco Console: desktop application for parallel work with several AI models — Go core, TypeScript interface, Tauri 2 shell. | Go, HTML, TypeScript | 4,376 |
-| danaco-core-kvm <sub>private</sub> | Danaco Core: legal reasoning engine with source attribution, MCP bridges, document generation and the LEX database engine. | Python, HTML, CSS | 58 |
-| danaco-e-kancelaria-kvm <sub>private</sub> | Danaco e-Kancelaria: application for law firms (e-kancelaria.app) — Next.js website, Cloudflare Worker and the Danaco Core legal reasoning engine. | TypeScript, HTML, Python | 749 |
 | [danaco-hotels](https://github.com/DanacoOfficial/danaco-hotels) | Danaco Hotels: hotel platform for Imperis Hotels — brand website, direct booking, property management, channel manager, CRM and a guest app for Android, in Polish, English and German. Product page; source code is private. | TypeScript, Python, Shell | 58 |
-| danaco-hotels-kvm <sub>private</sub> | Danaco Hotels: hotel platform monorepository for Imperis Hotels — brand website and booking engine, property management system, channel manager, CRM, guest Android app, AI concierge and design system. | TypeScript, Python, Shell | 58 |
-| danaco-lex-instytucje-kvm <sub>private</sub> | Danaco LEX Institutions: database of Polish public institutions — sources, assembly, search and production service. | Python, HTML, Shell | 366 |
-| danaco-lex-kvm <sub>private</sub> | Danaco LEX: versioned corpus of Polish legal acts, case law and commentaries with retrieval-augmented search. | Python, TypeScript, CSS | 576 |
-| danaco-lynx-kvm <sub>private</sub> | Danaco Lynx: browser application with its AI service (monorepository). | JavaScript, Python, HTML | 222 |
-| danaco-mail-kvm <sub>private</sub> | Danaco Mail: mail application — core, group features and web client (monorepository). | TypeScript, CSS, JavaScript | 63 |
-| danaco-nexus-1.0-kvm <sub>private</sub> | Danaco Nexus 1.0: application platform monorepository — Nexus One browser, Nexus Mail, Nexus Home identity service, cloud storage and shared platform. | TypeScript, Python, JavaScript | 6,351 |
-| danaco-nexus-2.0-kvm <sub>private</sub> | Danaco Nexus 2.0: application platform monorepository — applications, platform services, interface contracts and end-to-end tests. | Python, TypeScript, JavaScript | 775 |
-| danaco-nexus-pulse-kvm <sub>private</sub> | Danaco Nexus Pulse: real-time voice AI assistant with voice-reactive animation, voice and text conversations and internet access. | TypeScript, Python, Shell | 116 |
-| danaco-pilot-kvm <sub>private</sub> | Danaco Pilot: core of the e-Administrator with its skills for server administration. | JavaScript, Python, HTML | 164 |
-| danaco-too-kvm <sub>private</sub> | Danaco Too: personal assistant for Android, Windows and the browser with a shared core. | Python, Kotlin, TypeScript | 305 |
+
+The total also includes internal repositories that are not listed here.
 
 <sub>Generated 2026-12-22 from the GitHub API by `.github/scripts/profile_stats.py`; private repositories are listed by name and scope only.</sub>
 
