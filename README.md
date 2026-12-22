@@ -24,9 +24,6 @@ from architecture and contracts to release engineering and server operations. Ev
 [Danaco Official](https://github.com/DanacoOfficial) organization under one engineering standard; the repository
 catalog below is generated daily from that organization.
 
-The principle that governs the products comes from legal technology: **the human decides, the system supports**.
-AI agents perform the work; decisions, approvals and accountability remain with people.
-
 ## Engineering domains
 
 | Domain | Scope of work |
