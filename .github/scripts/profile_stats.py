@@ -28,6 +28,8 @@ API = "https://api.github.com/graphql"
 ROOT = pathlib.Path(os.environ.get("STATS_ROOT", pathlib.Path(__file__).resolve().parents[2]))
 ORG = os.environ.get("STATS_ORG", "DanacoOfficial")
 START, END = "<!-- profile-stats:start -->", "<!-- profile-stats:end -->"
+#: A public product page takes its stack and commits from the private source repository with this name suffix.
+SOURCE_SUFFIX = "-kvm"
 BLUE, YELLOW = "#1aa0dc", "#f5c400"
 PALETTE = ["#1f2d5a", "#1aa0dc", "#f5c400", "#2f6fb5", "#7fc8ec", "#3d4f80", "#9aa7c2", "#d9a400", "#0e6e9c", "#c5cde0", "#e4e8f0"]
 
@@ -161,20 +163,21 @@ def catalog_section(repos: list[dict]) -> list[str]:
                   "| Repository | Scope | Stack | Commits |", "|---|---|---|--:|"]
         for repo in members:
             placed.add(repo["name"])
-            lines.append(row(repo))
+            lines.append(row(repo, by_name))
     others = [repo for name, repo in by_name.items() if name not in placed and name not in catalog.get("hidden", [])]
     if others:
         lines += ["", "#### Other", "", "| Repository | Scope | Stack | Commits |", "|---|---|---|--:|"]
-        lines += [row(repo) for repo in sorted(others, key=lambda item: item["name"])]
+        lines += [row(repo, by_name) for repo in sorted(others, key=lambda item: item["name"])]
     return lines
 
 
-def row(repo: dict) -> str:
-    edges = sorted(repo["languages"]["edges"], key=lambda edge: -edge["size"])[:3]
+def row(repo: dict, by_name: dict[str, dict]) -> str:
+    source = by_name.get(repo["name"] + SOURCE_SUFFIX, repo)
+    edges = sorted(source["languages"]["edges"], key=lambda edge: -edge["size"])[:3]
     stack = ", ".join(edge["node"]["name"] for edge in edges) or "—"
     name = f"[{repo['name']}]({repo['url']})" if not repo["isPrivate"] else f"{repo['name']} <sub>private</sub>"
     scope = (repo["description"] or "").replace("|", "\\|")
-    return f"| {name} | {scope} | {stack} | {number(commits(repo))} |"
+    return f"| {name} | {scope} | {stack} | {number(commits(source))} |"
 
 
 def main() -> None:
