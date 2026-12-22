@@ -5,7 +5,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-  <img src="assets/banner.png" alt="Dariusz Naharnowicz, Founder and President of Danaco Group" width="100%">
+  <img src="assets/banner.png" alt="Dariusz Naharnowicz, founder and lead engineer of Danaco Group: programming languages, AI agent runtimes, legal-tech and platforms" width="100%">
 </picture>
 
 **Founder and President of Danaco Group · Lead engineer of [Danaco Official](https://github.com/DanacoOfficial)**
@@ -22,7 +22,7 @@ I lead the engineering of Danaco Group and write a substantial part of its code.
 and shell design, AI agent runtimes, developer tooling, legal information systems and multi-application platforms,
 from architecture and contracts to release engineering and server operations. Every product is developed in the
 [Danaco Official](https://github.com/DanacoOfficial) organization under one engineering standard; the repository
-catalog below is generated from that organization.
+catalog below is generated daily from that organization.
 
 The principle that governs the products comes from legal technology: **the human decides, the system supports**.
 AI agents perform the work; decisions, approvals and accountability remain with people.
