@@ -3,7 +3,7 @@
     {
       "title": "Developer platform and AI agent runtime",
       "summary": "Agent runtime, terminal application, MCP tool server, model gateway, a journaled command shell and the program catalog used by agents in production.",
-      "repositories": ["danaco-code-cli", "danaco-code-mcp", "danaco-api-gateway", "danaco-nurt", "danaco-console", "danaco-programs"]
+      "repositories": ["danaco-code-cli", "danaco-code-mcp", "danaco-nurt", "danaco-console", "danaco-programs"]
     },
     {
       "title": "Application platforms",
@@ -26,5 +26,5 @@
       "repositories": ["danaco-group", ".github"]
     }
   ],
-  "hidden": []
+  "hidden": ["danaco-api-gateway", "danaco-api-gateway-kvm"]
 }
