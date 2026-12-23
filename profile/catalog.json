@@ -8,7 +8,7 @@
     {
       "title": "Application platforms",
       "summary": "Multi-application platforms with shared identity, mail, browser, voice and assistant services, delivered as polyglot monorepositories.",
-      "repositories": ["danaco-nexus-1.0", "danaco-nexus-2.0", "danaco-nexus-pulse", "danaco-mail", "danaco-lynx", "danaco-aio", "danaco-too", "danaco-hotels"]
+      "repositories": ["danaco-nexus-1.0", "danaco-nexus-2.0", "danaco-nexus-ziko", "danaco-mail", "danaco-lynx", "danaco-aio", "danaco-too", "danaco-hotels"]
     },
     {
       "title": "Legal technology",
