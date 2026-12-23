@@ -39,7 +39,7 @@ catalog below is generated daily from that organization.
 | Area | Practice |
 |---|---|
 | Repository layout | One repository per product, monorepository layout by profile (`apps/`, `services/`, `packages/`, `contracts/`, `deploy/`, `tests/`, `docs/`) |
-| Change flow | Trunk-based development, short-lived branches, pull requests merged only through a merge queue |
+| Change flow | Short-lived branches; `main` changes only through a pull request merged as one commit (squash); `main` cannot be deleted |
 | Commits and versions | Conventional Commits 1.0.0 with DCO sign-off, Semantic Versioning 2.0.0, changelog per release |
 | Verification | Own verification infrastructure instead of hosted CI: verification engine before every push and merge, contract tests, integration and end-to-end suites, secret scanning in history |
 | Security | Dependabot in every repository; secret scanning with push protection in public repositories; private vulnerability reporting |
