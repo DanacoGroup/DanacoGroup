@@ -62,10 +62,10 @@ Agent runtime, terminal application, MCP tool server, model gateway, and a journ
 
 | Repository | Scope | Stack | Commits |
 |---|---|---|--:|
-| [danaco-code-cli](https://github.com/DanacoOfficial/danaco-code-cli) | Danaco Code CLI: The command-line application and SDK of the Danaco Agent runtime for Linux and Windows. Product page; source code is private. | Python, Shell | 3 |
-| [danaco-code-mcp](https://github.com/DanacoOfficial/danaco-code-mcp) | Danaco Code MCP: The Danaco MCP tool package for Danaco Code CLI: one MCP server with tools for files, shell, web, tasks, agents and programs. Product page; source code is private. | Python, Shell, TypeScript | 627 |
-| [danaco-nurt](https://github.com/DanacoOfficial/danaco-nurt) | Danaco Nurt: a command shell and language where every change can be undone. | Rust, Python, Shell | 4,333 |
-| [danaco-console](https://github.com/DanacoOfficial/danaco-console) | Danaco Console: A desktop application for working with AI models: a Go core, a TypeScript interface and a Tauri 2 shell. Product page; source code is private. | Go, HTML, TypeScript | 4,378 |
+| [danaco-code-cli](https://github.com/DanacoOfficial/danaco-code-cli) | Danaco Code CLI: The command-line application and SDK of the Danaco Agent runtime for Linux and Windows. Product page; source code is private. | Python, Shell | 4 |
+| [danaco-code-mcp](https://github.com/DanacoOfficial/danaco-code-mcp) | Danaco Code MCP: The Danaco MCP tool package for Danaco Code CLI: one MCP server with tools for files, shell, web, tasks, agents and programs. Product page; source code is private. | Python, Shell | 4 |
+| [danaco-nurt](https://github.com/DanacoOfficial/danaco-nurt) | Danaco Nurt: a command shell and language where every change can be undone. | Rust, Python, Shell | 4,737 |
+| [danaco-console](https://github.com/DanacoOfficial/danaco-console) | Danaco Console: A desktop application for working with AI models: a Go core, a TypeScript interface and a Tauri 2 shell. Product page; source code is private. | Python, Shell | 4 |
 
 #### Application platforms
 
@@ -73,14 +73,14 @@ Multi-application platforms with shared identity, mail, browser, voice and assis
 
 | Repository | Scope | Stack | Commits |
 |---|---|---|--:|
-| [danaco-nexus-1.0](https://github.com/DanacoOfficial/danaco-nexus-1.0) | Danaco Nexus 1.0: The first generation of the Danaco Nexus product family: an AI work assistant, accounts and payments, e-mail and a browser with synchronisation. Product page; source code is private. | TypeScript, Python, JavaScript | 6,408 |
-| [danaco-nexus-2.0](https://github.com/DanacoOfficial/danaco-nexus-2.0) | Danaco Nexus 2.0: The second generation of the Danaco Nexus platform: one account for chat with AI, cloud storage, AI studios and the Nexus One browser. Product page; source code is private. | Python, TypeScript, JavaScript | 777 |
-| [danaco-nexus-ziko](https://github.com/DanacoOfficial/danaco-nexus-ziko) | Nexus Ziko: voice AI assistant with a live voice-reactive interface. Product page; source code is private. | TypeScript, Python, Shell | 118 |
-| [danaco-mail](https://github.com/DanacoOfficial/danaco-mail) | Danaco Mail: E-mail for companies: mail core, group features and a web client. Product page; source code is private. | TypeScript, Python, CSS | 65 |
-| [danaco-lynx](https://github.com/DanacoOfficial/danaco-lynx) | Danaco Lynx: A company web browser on the Chromium engine with a built-in Danaco AI assistant. Product page; source code is private. | JavaScript, Python, HTML | 224 |
-| [danaco-aio](https://github.com/DanacoOfficial/danaco-aio) | Danaco AiO: An operating platform that brings communication, work, entertainment and tools into one shell. Product page; source code is private. | TypeScript, CSS, Python | 29 |
-| [danaco-too](https://github.com/DanacoOfficial/danaco-too) | Danaco Too: A personal AI assistant with apps for Android and Windows, a browser extension and a secure core. Product page; source code is private. | Python, Kotlin, TypeScript | 305 |
-| [danaco-hotels](https://github.com/DanacoOfficial/danaco-hotels) | Danaco Hotels: hotel platform for Imperis Hotels — brand website, direct booking, property management, channel manager, CRM and a guest app for Android, in Polish, English and German. Product page; source code is private. | TypeScript, Python, Shell | 61 |
+| [danaco-nexus-1.0](https://github.com/DanacoOfficial/danaco-nexus-1.0) | Danaco Nexus 1.0: The first generation of the Danaco Nexus product family: an AI work assistant, accounts and payments, e-mail and a browser with synchronisation. Product page; source code is private. | Python, Shell | 7 |
+| [danaco-nexus-2.0](https://github.com/DanacoOfficial/danaco-nexus-2.0) | Danaco Nexus 2.0: The second generation of the Danaco Nexus platform: one account for chat with AI, cloud storage, AI studios and the Nexus One browser. Product page; source code is private. | Python, Shell | 4 |
+| [danaco-nexus-ziko](https://github.com/DanacoOfficial/danaco-nexus-ziko) | Nexus Ziko: voice AI assistant with a live voice-reactive interface. Product page; source code is private. | Python, Shell | 5 |
+| [danaco-mail](https://github.com/DanacoOfficial/danaco-mail) | Danaco Mail: E-mail for companies: mail core, group features and a web client. Product page; source code is private. | Python, Shell | 4 |
+| [danaco-lynx](https://github.com/DanacoOfficial/danaco-lynx) | Danaco Lynx: A company web browser on the Chromium engine with a built-in Danaco AI assistant. Product page; source code is private. | Python, Shell | 4 |
+| [danaco-aio](https://github.com/DanacoOfficial/danaco-aio) | Danaco AiO: An operating platform that brings communication, work, entertainment and tools into one shell. Product page; source code is private. | Python, Shell | 4 |
+| [danaco-too](https://github.com/DanacoOfficial/danaco-too) | Danaco Too: A personal AI assistant with apps for Android and Windows, a browser extension and a secure core. Product page; source code is private. | Python, Shell | 4 |
+| [danaco-hotels](https://github.com/DanacoOfficial/danaco-hotels) | Danaco Hotels: hotel platform for Imperis Hotels — brand website, direct booking, property management, channel manager, CRM and a guest app for Android, in Polish, English and German. Product page; source code is private. | Python, Shell | 20 |
 
 #### Legal technology
 
@@ -88,10 +88,10 @@ Versioned Polish law corpus with retrieval-augmented search, legal reasoning eng
 
 | Repository | Scope | Stack | Commits |
 |---|---|---|--:|
-| [danaco-lex](https://github.com/DanacoOfficial/danaco-lex) | Danaco LEX: A database of Polish law: versioned legal acts, case law and commentaries, searchable by meaning. Product page; source code is private. | Python, TypeScript, CSS | 578 |
-| [danaco-lex-instytucje](https://github.com/DanacoOfficial/danaco-lex-instytucje) | Danaco LEX Institutions: a database of Polish courts, offices and other authorities, with territorial jurisdiction, appeal paths, search and an API. Product page; source code is private. | Python, HTML, Shell | 368 |
-| [danaco-core](https://github.com/DanacoOfficial/danaco-core) | Danaco Core: The legal AI core of Danaco: the LexAI Pro analysis server, MCP bridges, a PDF generator and an assistant. Product page; source code is private. | Python, HTML, CSS | 63 |
-| [danaco-e-kancelaria](https://github.com/DanacoOfficial/danaco-e-kancelaria) | e-kancelaria.app: An online legal office: case wizard, AI legal analysis based on Polish law and ready documents in PDF. Product page; source code is private. | TypeScript, HTML, Python | 751 |
+| [danaco-lex](https://github.com/DanacoOfficial/danaco-lex) | Danaco LEX: A database of Polish law: versioned legal acts, case law and commentaries, searchable by meaning. Product page; source code is private. | Python, Shell | 4 |
+| [danaco-lex-instytucje](https://github.com/DanacoOfficial/danaco-lex-instytucje) | Danaco LEX Institutions: a database of Polish courts, offices and other authorities, with territorial jurisdiction, appeal paths, search and an API. Product page; source code is private. | Python, Shell | 6 |
+| [danaco-core](https://github.com/DanacoOfficial/danaco-core) | Danaco Core: The legal AI core of Danaco: the LexAI Pro analysis server, MCP bridges, a PDF generator and an assistant. Product page; source code is private. | Python, Shell | 4 |
+| [danaco-e-kancelaria](https://github.com/DanacoOfficial/danaco-e-kancelaria) | e-kancelaria.app: An online legal office: case wizard, AI legal analysis based on Polish law and ready documents in PDF. Product page; source code is private. | Python, Shell | 4 |
 
 #### Infrastructure, quality and operations
 
@@ -99,8 +99,8 @@ Server configuration as code, release tooling, the e-Administrator and the repos
 
 | Repository | Scope | Stack | Commits |
 |---|---|---|--:|
-| [danaco-pilot](https://github.com/DanacoOfficial/danaco-pilot) | Danaco Pilot: The e-Administrator: an AI office administrator with an office hub, document scanning and a mobile app. Product page; source code is private. | JavaScript, Python, HTML | 166 |
-| [danaco-repository-template](https://github.com/DanacoOfficial/danaco-repository-template) | Danaco repository template: documents, hooks and working rules; projects are created with the GitRepository tool. | Python, Shell | 18 |
+| [danaco-pilot](https://github.com/DanacoOfficial/danaco-pilot) | Danaco Pilot: The e-Administrator: an AI office administrator with an office hub, document scanning and a mobile app. Product page; source code is private. | Python, Shell | 4 |
+| [danaco-repository-template](https://github.com/DanacoOfficial/danaco-repository-template) | Danaco repository template: documents, hooks and working rules; projects are created with the GitRepository tool. | Python, Shell | 21 |
 
 #### Corporate
 
@@ -108,12 +108,12 @@ Websites and organization-wide community health files.
 
 | Repository | Scope | Stack | Commits |
 |---|---|---|--:|
-| [danaco-group](https://github.com/DanacoOfficial/danaco-group) | Danaco Group: a Polish and Estonian capital group. Hotels, technology, real estate and media under one standard. Presentation page. | HTML, CSS, Python | 34 |
-| [.github](https://github.com/DanacoOfficial/.github) | Danaco Official organization profile and default community health files: security policy, contribution guide, code of conduct, support, issue and pull request templates. | — | 26 |
+| [danaco-group](https://github.com/DanacoOfficial/danaco-group) | Danaco Group: a Polish and Estonian capital group. Hotels, technology, real estate and media under one standard. Presentation page. | Python, Shell | 7 |
+| [.github](https://github.com/DanacoOfficial/.github) | Danaco Official organization profile and default community health files: security policy, contribution guide, code of conduct, support, issue and pull request templates. | Python, Shell | 30 |
 
 The total also includes internal repositories that are not listed here.
 
-<sub>Generated 2026-12-23 from the GitHub API by `.github/scripts/profile_stats.py`.</sub>
+<sub>Generated 2026-12-24 from the GitHub API by `.github/scripts/profile_stats.py`.</sub>
 
 <!-- profile-stats:end -->
 
