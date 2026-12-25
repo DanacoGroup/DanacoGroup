@@ -64,7 +64,7 @@ Agent runtime, terminal application, MCP tool server, model gateway, and a journ
 |---|---|---|--:|
 | [danaco-code-cli](https://github.com/DanacoOfficial/danaco-code-cli) | Danaco Code CLI: The command-line application and SDK of the Danaco Agent runtime for Linux and Windows. Product page; source code is private. | Python, Shell | 4 |
 | [danaco-code-mcp](https://github.com/DanacoOfficial/danaco-code-mcp) | Danaco Code MCP: The Danaco MCP tool package for Danaco Code CLI: one MCP server with tools for files, shell, web, tasks, agents and programs. Product page; source code is private. | Python, Shell | 4 |
-| [danaco-nurt](https://github.com/DanacoOfficial/danaco-nurt) | Danaco Nurt: a command shell and language where every change can be undone. | Rust, Python, Shell | 4,737 |
+| [danaco-nurt](https://github.com/DanacoOfficial/danaco-nurt) | Danaco Nurt: a command shell and language where every change can be undone. | Python, C#, Java | 7 |
 | [danaco-console](https://github.com/DanacoOfficial/danaco-console) | Danaco Console: A desktop application for working with AI models: a Go core, a TypeScript interface and a Tauri 2 shell. Product page; source code is private. | Python, Shell | 4 |
 
 #### Application platforms
@@ -73,7 +73,7 @@ Multi-application platforms with shared identity, mail, browser, voice and assis
 
 | Repository | Scope | Stack | Commits |
 |---|---|---|--:|
-| [danaco-nexus-1.0](https://github.com/DanacoOfficial/danaco-nexus-1.0) | Danaco Nexus 1.0: The first generation of the Danaco Nexus product family: an AI work assistant, accounts and payments, e-mail and a browser with synchronisation. Product page; source code is private. | Python, Shell | 7 |
+| [danaco-nexus-1.0](https://github.com/DanacoOfficial/danaco-nexus-1.0) | Danaco Nexus 1.0: The first generation of the Danaco Nexus product family: an AI work assistant, accounts and payments, e-mail and a browser with synchronisation. Product page; source code is private. | Python, Shell | 8 |
 | [danaco-nexus-2.0](https://github.com/DanacoOfficial/danaco-nexus-2.0) | Danaco Nexus 2.0: The second generation of the Danaco Nexus platform: one account for chat with AI, cloud storage, AI studios and the Nexus One browser. Product page; source code is private. | Python, Shell | 4 |
 | [danaco-nexus-ziko](https://github.com/DanacoOfficial/danaco-nexus-ziko) | Nexus Ziko: voice AI assistant with a live voice-reactive interface. Product page; source code is private. | Python, Shell | 5 |
 | [danaco-mail](https://github.com/DanacoOfficial/danaco-mail) | Danaco Mail: E-mail for companies: mail core, group features and a web client. Product page; source code is private. | Python, Shell | 4 |
@@ -113,7 +113,7 @@ Websites and organization-wide community health files.
 
 The total also includes internal repositories that are not listed here.
 
-<sub>Generated 2026-12-24 from the GitHub API by `.github/scripts/profile_stats.py`.</sub>
+<sub>Generated 2026-12-25 from the GitHub API by `.github/scripts/profile_stats.py`.</sub>
 
 <!-- profile-stats:end -->
 
