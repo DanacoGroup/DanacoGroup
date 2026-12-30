@@ -4,14 +4,19 @@
 # https://github.com/DanacoOfficial | support@danaco-group.pl
 """Builds the engineering statistics of the DanacoGroup profile.
 
-Reads the repositories of the organization and the contributions of the account through the GitHub GraphQL API,
+Reads the repositories of the two organizations and the contributions of the account through the GitHub GraphQL API,
 then rewrites the README section between the markers ``<!-- profile-stats:start -->`` and
 ``<!-- profile-stats:end -->`` and the images ``assets/metrics.svg`` and ``assets/languages.svg``.
 
 Environment:
-    STATS_TOKEN   token with read access to the organization repositories (required)
-    STATS_ORG     organization login (default DanacoOfficial)
-    STATS_ROOT    repository root (default: two levels above this file)
+    STATS_TOKEN       token with read access to the repositories of both organizations (required)
+    STATS_ORG         organization of the public product pages (default DanacoOfficial)
+    STATS_SOURCE_ORG  organization of the private source repositories (default DanacoCode)
+    STATS_ROOT        repository root (default: two levels above this file)
+
+A product has a source repository and a public page of the same name. The figures count the source repository and
+leave the page out; a public repository without a source repository counts itself.
+
 Catalog: ``profile/catalog.json`` assigns repositories to domains; repositories outside the catalog go to "Other".
 """
 from __future__ import annotations
@@ -27,9 +32,10 @@ import urllib.request
 API = "https://api.github.com/graphql"
 ROOT = pathlib.Path(os.environ.get("STATS_ROOT", pathlib.Path(__file__).resolve().parents[2]))
 ORG = os.environ.get("STATS_ORG", "DanacoOfficial")
+SOURCE_ORG = os.environ.get("STATS_SOURCE_ORG", "DanacoCode")
 START, END = "<!-- profile-stats:start -->", "<!-- profile-stats:end -->"
-#: A public product page takes its stack and commits from the private source repository with this name suffix.
-SOURCE_SUFFIX = "-kvm"
+#: Languages from which a repository counts as multi-language.
+MULTI_LANGUAGE = 4
 BLUE, YELLOW = "#1aa0dc", "#f5c400"
 PALETTE = ["#1f2d5a", "#1aa0dc", "#f5c400", "#2f6fb5", "#7fc8ec", "#3d4f80", "#9aa7c2", "#d9a400", "#0e6e9c", "#c5cde0", "#e4e8f0"]
 
@@ -75,11 +81,12 @@ def graphql(query: str, variables: dict) -> dict:
     return payload["data"]
 
 
-def repositories() -> list[dict]:
+def repositories(org: str) -> list[dict]:
+    """Returns the active repositories of an organization without the forks."""
     items, cursor = [], None
     while True:
-        page = graphql(REPOSITORIES, {"org": ORG, "cursor": cursor})["organization"]["repositories"]
-        items.extend(node for node in page["nodes"] if not node["isFork"])
+        page = graphql(REPOSITORIES, {"org": org, "cursor": cursor})["organization"]["repositories"]
+        items.extend(node for node in page["nodes"] if not node["isFork"] and not node["isArchived"])
         if not page["pageInfo"]["hasNextPage"]:
             return items
         cursor = page["pageInfo"]["endCursor"]
@@ -150,9 +157,17 @@ def svg_languages(totals: list[tuple[str, int]]) -> str:
     return "\n".join(parts)
 
 
-def catalog_section(repos: list[dict]) -> list[str]:
+def counted(pages: list[dict], sources: list[dict]) -> list[dict]:
+    """Returns the repositories that the figures count: the sources and the pages without a source."""
+    names = {repo["name"] for repo in sources}
+    return sources + [repo for repo in pages if repo["name"] not in names]
+
+
+def catalog_section(pages: list[dict], sources: list[dict]) -> list[str]:
+    """Returns the catalog: a row per public page with the stack and the commits of its source repository."""
     catalog = json.loads((ROOT / "profile" / "catalog.json").read_text(encoding="utf-8"))
-    by_name = {repo["name"]: repo for repo in repos if not repo["isArchived"]}
+    by_name = {repo["name"]: repo for repo in pages}
+    source_of = {repo["name"]: repo for repo in sources}
     placed: set[str] = set()
     lines: list[str] = []
     for group in catalog["groups"]:
@@ -163,19 +178,17 @@ def catalog_section(repos: list[dict]) -> list[str]:
                   "| Repository | Scope | Stack | Commits |", "|---|---|---|--:|"]
         for repo in members:
             placed.add(repo["name"])
-            lines.append(row(repo, by_name))
-    # A source repository with a public product page is already counted in the row of that page.
-    sources = {name + SOURCE_SUFFIX for name in by_name}
-    skipped = placed | sources | set(catalog.get("hidden", []))
-    others = [repo for name, repo in by_name.items() if name not in skipped]
+            lines.append(row(repo, source_of))
+    skipped = placed | set(catalog.get("hidden", []))
+    others = [repo for name, repo in by_name.items() if name not in skipped and not repo["isPrivate"]]
     if others:
         lines += ["", "#### Other", "", "| Repository | Scope | Stack | Commits |", "|---|---|---|--:|"]
-        lines += [row(repo, by_name) for repo in sorted(others, key=lambda item: item["name"])]
+        lines += [row(repo, source_of) for repo in sorted(others, key=lambda item: item["name"])]
     return lines
 
 
-def row(repo: dict, by_name: dict[str, dict]) -> str:
-    source = by_name.get(repo["name"] + SOURCE_SUFFIX, repo)
+def row(repo: dict, source_of: dict[str, dict]) -> str:
+    source = source_of.get(repo["name"], repo)
     edges = sorted(source["languages"]["edges"], key=lambda edge: -edge["size"])[:3]
     stack = ", ".join(edge["node"]["name"] for edge in edges) or "—"
     name = f"[{repo['name']}]({repo['url']})" if not repo["isPrivate"] else f"{repo['name']} <sub>private</sub>"
@@ -184,20 +197,24 @@ def row(repo: dict, by_name: dict[str, dict]) -> str:
 
 
 def main() -> None:
-    repos = repositories()
+    pages, sources = repositories(ORG), repositories(SOURCE_ORG)
+    if not sources:
+        sys.exit(f"STATS_TOKEN reads no repository of {SOURCE_ORG}; the figures would leave out the source code")
     year, quarter = contributions(365), contributions(90)
-    active = [repo for repo in repos if not repo["isArchived"]]
+    active = counted(pages, sources)
+    since = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=90)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    changed = sum(1 for repo in active if (repo["pushedAt"] or "") >= since)
     totals = language_totals(active)
-    monorepos = sum(1 for repo in active if len(repo["languages"]["edges"]) >= 4)
+    monorepos = sum(1 for repo in active if len(repo["languages"]["edges"]) >= MULTI_LANGUAGE)
     cards = [
-        (number(len(active)), f"repositories in {ORG}"),
+        (number(len(active)), "source repositories"),
         (number(sum(commits(repo) for repo in active)), "commits on default branches"),
         (number(quarter["totalCommitContributions"]), "commits in the last 90 days"),
         (number(quarter["totalPullRequestContributions"]), "pull requests in the last 90 days"),
         (number(year["contributionCalendar"]["totalContributions"]), "contributions in the last year"),
         (number(len(totals)), "languages and formats"),
         (number(monorepos), "multi-language repositories"),
-        (number(quarter["totalRepositoriesWithContributedCommits"]), "repositories changed in 90 days"),
+        (number(changed), "repositories changed in 90 days"),
     ]
     assets = ROOT / "assets"
     assets.mkdir(exist_ok=True)
@@ -205,11 +222,11 @@ def main() -> None:
     (assets / "languages.svg").write_text(svg_languages(totals) + "\n", encoding="utf-8")
     today = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")
     section = [START, "", '<img src="assets/metrics.svg" alt="Engineering metrics" width="100%">', "",
-               "**Languages by code size across the organization**", "",
+               "**Languages by code size across the source repositories**", "",
                '<img src="assets/languages.svg" alt="Languages by code size" width="100%">', "",
                "### Repository catalog"]
-    section += catalog_section(active)
-    section += ["", "The total also includes internal repositories that are not listed here.", "", f"<sub>Generated {today} from the GitHub API by `.github/scripts/profile_stats.py`.</sub>", "", END]
+    section += catalog_section(pages, sources)
+    section += ["", "Stack and commits come from the source repository of each product. The totals also include internal repositories that are not listed here.", "", f"<sub>Generated {today} from the GitHub API by `.github/scripts/profile_stats.py`.</sub>", "", END]
     readme = ROOT / "README.md"
     text = readme.read_text(encoding="utf-8")
     head, _, rest = text.partition(START)
