@@ -110,7 +110,7 @@ Websites and organization-wide community health files.
 | Repository | Scope | Stack | Commits |
 |---|---|---|--:|
 | [danaco-group](https://github.com/DanacoOfficial/danaco-group) | Danaco Group: a Polish and Estonian capital group. Hotels, technology, real estate and media under one standard. Presentation page. | HTML, CSS, Python | 44 |
-| [.github](https://github.com/DanacoOfficial/.github) | Danaco Official organization profile and default community health files: security policy, contribution guide, code of conduct, support, issue and pull request templates. | Python, Shell | 30 |
+| [.github](https://github.com/DanacoOfficial/.github) | Danaco Official organization profile and default community health files: security policy, contribution guide, code of conduct, support, issue and pull request templates. | Python, Shell | 31 |
 
 Stack and commits come from the source repository of each product. The totals also include internal repositories that are not listed here.
 
