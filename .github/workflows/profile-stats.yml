@@ -3,7 +3,7 @@
 # https://github.com/DanacoOfficial | support@danaco-group.pl
 #
 # Refreshes the engineering statistics of the profile once a day and on demand.
-# Secret STATS_TOKEN: token with read access to the DanacoOfficial repositories.
+# Secret STATS_TOKEN: token with read access to the repositories of DanacoOfficial and DanacoCode.
 # Commits use the github-actions[bot] identity, so the refresh does not count as account activity.
 name: Profile statistics
 
