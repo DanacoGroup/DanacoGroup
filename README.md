@@ -63,8 +63,8 @@ Agent runtime, terminal application, MCP tool server, model gateway, and a journ
 
 | Repository | Scope | Stack | Commits |
 |---|---|---|--:|
-| [danaco-code-cli](https://github.com/DanacoOfficial/danaco-code-cli) | Danaco Code CLI: The command-line application and SDK of the Danaco Agent runtime for Linux and Windows. Product page; source code is private. | Python, Shell | 6 |
-| [danaco-code-mcp](https://github.com/DanacoOfficial/danaco-code-mcp) | Danaco Code MCP: The Danaco MCP tool package for Danaco Code CLI: one MCP server with tools for files, shell, web, tasks, agents and programs. Product page; source code is private. | Python, Shell, TypeScript | 645 |
+| [danaco-code-cli](https://github.com/DanacoOfficial/danaco-code-cli) | Danaco Code CLI: The command-line application and SDK of the Danaco Agent runtime for Linux and Windows. Product page; source code is private. | TypeScript, JavaScript, CSS | 249 |
+| [danaco-code-mcp](https://github.com/DanacoOfficial/danaco-code-mcp) | Danaco Code MCP: The Danaco MCP tool package for Danaco Code CLI: one MCP server with tools for files, shell, web, tasks, agents and programs. Product page; source code is private. | Python, Shell, TypeScript | 652 |
 | [danaco-nurt](https://github.com/DanacoOfficial/danaco-nurt) | Danaco Nurt: a command shell and language where every change can be undone. | Rust, Python, JavaScript | 4,775 |
 | [danaco-console](https://github.com/DanacoOfficial/danaco-console) | Danaco Console: A desktop application for working with AI models: a Go core, a TypeScript interface and a Tauri 2 shell. Product page; source code is private. | Go, HTML, TypeScript | 4,381 |
 
@@ -109,12 +109,12 @@ Websites and organization-wide community health files.
 
 | Repository | Scope | Stack | Commits |
 |---|---|---|--:|
-| [danaco-group](https://github.com/DanacoOfficial/danaco-group) | Danaco Group: a Polish and Estonian capital group. Hotels, technology, real estate and media under one standard. Presentation page. | HTML, CSS, Python | 44 |
+| [danaco-group](https://github.com/DanacoOfficial/danaco-group) | Danaco Group: a Polish and Estonian capital group. Hotels, technology, real estate and media under one standard. Presentation page. | HTML, JavaScript, CSS | 59 |
 | [.github](https://github.com/DanacoOfficial/.github) | Danaco Official organization profile and default community health files: security policy, contribution guide, code of conduct, support, issue and pull request templates. | Python, Shell | 31 |
 
 Stack and commits come from the source repository of each product. The totals also include internal repositories that are not listed here.
 
-<sub>Generated 2026-12-30 from the GitHub API by `.github/scripts/profile_stats.py`.</sub>
+<sub>Generated 2026-12-31 from the GitHub API by `.github/scripts/profile_stats.py`.</sub>
 
 <!-- profile-stats:end -->
 
