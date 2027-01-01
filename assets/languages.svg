@@ -1,30 +1,30 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="144" viewBox="0 0 960 144" role="img" aria-label="Languages by code size">
 <style>.t{font:400 14px "Segoe UI",Helvetica,Arial,sans-serif;fill:#1f2d5a}@media (prefers-color-scheme:dark){.t{fill:#e8edf7}}</style>
 <clipPath id="r"><rect x="6" y="8" width="948" height="16" rx="8"/></clipPath><g clip-path="url(#r)">
-<rect x="6.00" y="8" width="229.54" height="16" fill="#1f2d5a"/>
-<rect x="235.04" y="8" width="221.82" height="16" fill="#1aa0dc"/>
-<rect x="456.36" y="8" width="215.95" height="16" fill="#f5c400"/>
-<rect x="671.81" y="8" width="89.24" height="16" fill="#2f6fb5"/>
-<rect x="760.55" y="8" width="80.05" height="16" fill="#7fc8ec"/>
-<rect x="840.10" y="8" width="57.94" height="16" fill="#3d4f80"/>
-<rect x="897.54" y="8" width="19.75" height="16" fill="#9aa7c2"/>
-<rect x="916.79" y="8" width="15.33" height="16" fill="#d9a400"/>
-<rect x="931.62" y="8" width="5.26" height="16" fill="#0e6e9c"/>
-<rect x="936.38" y="8" width="4.90" height="16" fill="#c5cde0"/>
-<rect x="940.78" y="8" width="13.72" height="16" fill="#e4e8f0"/>
+<rect x="6.00" y="8" width="229.76" height="16" fill="#1f2d5a"/>
+<rect x="235.26" y="8" width="226.41" height="16" fill="#1aa0dc"/>
+<rect x="461.17" y="8" width="212.62" height="16" fill="#f5c400"/>
+<rect x="673.29" y="8" width="89.39" height="16" fill="#2f6fb5"/>
+<rect x="762.18" y="8" width="79.39" height="16" fill="#7fc8ec"/>
+<rect x="841.07" y="8" width="57.01" height="16" fill="#3d4f80"/>
+<rect x="897.58" y="8" width="19.64" height="16" fill="#9aa7c2"/>
+<rect x="916.72" y="8" width="15.32" height="16" fill="#d9a400"/>
+<rect x="931.54" y="8" width="5.18" height="16" fill="#0e6e9c"/>
+<rect x="936.22" y="8" width="4.90" height="16" fill="#c5cde0"/>
+<rect x="940.62" y="8" width="13.88" height="16" fill="#e4e8f0"/>
 </g>
 <circle cx="16" cy="47" r="6" fill="#1f2d5a"/>
 <text class="t" x="30" y="52">Python 24.2%</text>
 <circle cx="256" cy="47" r="6" fill="#1aa0dc"/>
-<text class="t" x="270" y="52">Rust 23.3%</text>
+<text class="t" x="270" y="52">Rust 23.8%</text>
 <circle cx="496" cy="47" r="6" fill="#f5c400"/>
-<text class="t" x="510" y="52">TypeScript 22.7%</text>
+<text class="t" x="510" y="52">TypeScript 22.4%</text>
 <circle cx="736" cy="47" r="6" fill="#2f6fb5"/>
 <text class="t" x="750" y="52">HTML 9.4%</text>
 <circle cx="16" cy="75" r="6" fill="#7fc8ec"/>
-<text class="t" x="30" y="80">JavaScript 8.4%</text>
+<text class="t" x="30" y="80">JavaScript 8.3%</text>
 <circle cx="256" cy="75" r="6" fill="#3d4f80"/>
-<text class="t" x="270" y="80">Go 6.1%</text>
+<text class="t" x="270" y="80">Go 6.0%</text>
 <circle cx="496" cy="75" r="6" fill="#9aa7c2"/>
 <text class="t" x="510" y="80">Shell 2.0%</text>
 <circle cx="736" cy="75" r="6" fill="#d9a400"/>
@@ -32,7 +32,7 @@
 <circle cx="16" cy="103" r="6" fill="#0e6e9c"/>
 <text class="t" x="30" y="108">Kotlin 0.5%</text>
 <circle cx="256" cy="103" r="6" fill="#c5cde0"/>
-<text class="t" x="270" y="108">C++ 0.5%</text>
+<text class="t" x="270" y="108">MDX 0.5%</text>
 <circle cx="496" cy="103" r="6" fill="#e4e8f0"/>
 <text class="t" x="510" y="108">Other 1.4%</text>
 </svg>
